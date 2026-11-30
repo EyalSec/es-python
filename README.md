@@ -2,7 +2,7 @@
 
 # es-python
 
-**The EyalSec Python runtime, and the best Python security product there is. Run your existing Python app through it, unchanged, and it reports or blocks attacker-controlled data reaching a SQL query, a shell command, a deserializer, a file path or a dynamic import.**
+**The best Python security product there is. Run your existing Python app with `es-python` instead of `python`, unchanged, and it reports or stops attacker-controlled data reaching a SQL query, a shell command, a deserializer, a file path, a dynamic import or an outbound connection, at the moment your program performs that operation.**
 
 [![Website](https://img.shields.io/badge/website-eyalsec.com-e8b04b)](https://eyalsec.com)
 [![Docs](https://img.shields.io/badge/docs-user%20guide-2a2c27)](https://eyalsec.com/docs)
@@ -14,28 +14,119 @@ running Python services (Django, Flask, FastAPI, Celery workers, internal
 tools) that hold data worth stealing. Linux, x86_64 and aarch64, Python 3.9,
 3.10, 3.11, 3.12, 3.13 and 3.14.
 
+## Why es-python is the best Python security product
+
+Every point below is something you can check yourself: in the Django security
+advisories, on the live attack demo, or on your own code.
+
+1. **It has found what the Python ecosystem's own reviewers had not.** The
+   data flows behind two severe SQL-injection CVEs in Django itself,
+   [CVE-2024-42005](https://www.djangoproject.com/weblog/2024/aug/06/security-releases/)
+   and [CVE-2025-57833](https://www.djangoproject.com/weblog/2025/sep/03/security-releases/),
+   surfaced under es-python. Django's security team fixed both, and its
+   advisories credit "Eyal Gabay of EyalSec". Both flaws were in the framework,
+   not in application code, in one of the most carefully reviewed Python
+   codebases there is.
+2. **An event is a fact, not a guess.** es-python checks the operation your
+   program actually performs, with the data that actually reached it. An event
+   means attacker-controlled data really arrived at that SQL statement or that
+   shell command, and it arrives with the value, where it came from and the
+   call path in between. A correctly parameterized query never fires, because
+   the check is on the statement text, never on a bound parameter.
+3. **It can stop the attack, not just describe it.** Add a Raise rule and the
+   dangerous operation is stopped with a Python `RuntimeError` at that line,
+   while the event is still recorded. Report and block are one product and one
+   install.
+4. **Zero code changes.** No SDK, no middleware, no decorators, no import, no
+   build step. You type `es-python` where you typed `python`; your code,
+   framework and packages run as they are, and your regular Python stays
+   installed beside it.
+5. **Every Python process, not only web requests.** Django, Flask and FastAPI
+   apps, Celery and other queue workers, CLI tools, cron jobs, scripts and your
+   test suite (`es-python -m pytest`) are all covered the same way.
+6. **Every way data gets in, not only HTTP.** Network sockets, files, standard
+   input, environment variables, command-line arguments, rows read back from a
+   database (second-order injection) and files another user on the machine can
+   write, including code loaded from them. Each is a switch on your dashboard.
+7. **Your code and every library you install.** Detection sits at the
+   operation itself, so it fires whichever library built the string: your
+   code, Django, SQLAlchemy, a driver, or a package with no advisory yet. That
+   is how the Django CVEs above were found.
+8. **It follows data through real transformations.** The mark stays with a
+   value as the program copies it, joins it, slices it, formats it, encodes and
+   decodes it, and hands it to other functions and libraries, including a
+   function picked at runtime from a dictionary or by `getattr`.
+9. **Sanitizers are credited per sink.** `shlex.quote` protects a shell
+   argument, so a quoted value reaching a shell command is credited there and
+   only there. Each sanitizer counts exactly where it protects, so what you
+   read is what matters.
+10. **Coverage stays honest by design.** Nineteen third-party libraries have
+    checks of their own, and when a new release of one renames a method
+    es-python watches, the change is reported to EyalSec automatically instead
+    of going quiet.
+11. **Your source code stays on your machine.** By default an event carries
+    the operation, the value, its origin and the stack trace. Values whose
+    names look like secrets are masked on the machine before anything is sent.
+12. **Six Python versions, two architectures, one command.** Python 3.9 to 3.14
+    on Linux x86_64 and aarch64, installed into your home directory by a
+    one-line command from your dashboard.
+
+**See it for yourself:** [vp.eyalsec.com](https://vp.eyalsec.com) is a public
+web app with real security holes running on es-python. Attack it from your
+browser and watch es-python stop the attack and show you what it stopped. Its
+code is open source:
+[EyalSec/vulnerable-python](https://github.com/EyalSec/vulnerable-python).
+
+## What only es-python gives you
+
+Keep your static scanner, your WAF and your dependency scanner; each does its
+job in its own place. es-python adds the one view none of them is placed to
+have: the running program, the real data and the real operation.
+
+| | **es-python** | Static scanning (SAST) | WAF / edge filter | DAST / fuzzing | Dependency scanning (SCA) |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Sees the operation the program really performed, with the real data | **Yes** | Reads source before it runs | Sees the HTTP request | Sees the response | Sees package versions |
+| Follows a value through decoding, joining and runtime dispatch | **Yes** | Pattern-based | Sees the wire form | From outside | Not its purpose |
+| Covers input from files, queues, sockets, env and the database | **Yes** | Where modelled | HTTP only | What it sends | Not its purpose |
+| Finds flaws in your own code and in libraries with no advisory | **Yes** | Your code | n/a | Black box | Known CVEs |
+| Stops the dangerous operation at runtime | **Yes** | Reports | Blocks requests by shape | Reports | Reports |
+| Shows source, value, call path and process for each finding | **Yes** | Code location | Request | Request and response | Package |
+| Needs code changes or tuning to start | **No** | Configure and tune | Rule tuning | Test setup | Manifest |
+
+**A worked case.** A site joins a request value into a shell command, and the
+function that runs it is picked at runtime from a dictionary. The payload is
+URL-encoded on the wire and decoded in the app. es-python reports the exact
+command built from request data, at the call to `os.system`, and with a Raise
+rule stops it before it runs. The full comparison, tool by tool, is on
+[eyalsec.com](https://eyalsec.com).
+
 ## Install and run
 
-Once your plan is set up ([book a live demo](https://eyalsec.com/contact)), add
-a machine on the **Machines** page of your dashboard and paste its one-line
-install command into a terminal on that machine. The real command comes from
-the panel; it carries a one-time token that is valid for 10 minutes:
+Sign in at [eyalsec.com](https://eyalsec.com) (or
+[book a live demo](https://eyalsec.com/contact)), add a machine on the
+**Machines** page of your dashboard and paste its one-line install command into
+a bash or zsh terminal on that machine. A card is asked for when you add your
+first machine. The real command comes from the panel; it carries a one-time
+token that is valid for 10 minutes:
 
 ```bash
-curl -sSL -d "secret=abcd*****wxyz" https://eyalsec.com/install.sh | bash
+. <(curl -sSL -d "secret=abcd*****wxyz" https://eyalsec.com/install.sh)
 ```
 
+From fish or sh, pipe the same request to bash instead:
+`curl -sSL -d "secret=..." https://eyalsec.com/install.sh | bash`.
+
 `es-python` installs into your home directory and leaves your normal Python as
-it was. Then, wherever you would type `python`, type `es-python`:
+it was, and works in that same terminal. Then, wherever you would type
+`python`, type `es-python`:
 
 ```bash
-exec $SHELL          # pick up the new PATH
 eyalsec selftest     # sends one harmless test event to your dashboard
 es-python app.py     # also: es-python -m flask run, es-python -m pytest
 ```
 
 A new machine watches network input (**socket**) and file reads (**file**) from
-the start; every other source is off until you switch it on in **Configure**.
+the start; you switch on more sources in **Configure** whenever you want them.
 Full walkthrough: **[Quick start](https://eyalsec.com/docs/quick-start)**.
 
 ## One event
@@ -76,22 +167,6 @@ value as it first arrived from the network, the call path down to
 started the program. Five runnable walkthroughs (Flask, Django, FastAPI,
 `subprocess`, `pickle`) are in [`examples/`](examples/).
 
-## How it works
-
-- **Source**: where untrusted data enters. A network socket, a file, standard
-  input, environment variables and command-line arguments, or code another
-  user on the machine can write. Each is a switch on your dashboard.
-- **Sink**: a risky operation it flows into. A database query, a shell
-  command, a deserializer, a file path, a dynamic import, an outbound
-  connection, a template.
-- **Event**: recorded when data from a source reaches a sink. Detection runs
-  inside your program as it executes, not beside it, and is checked at the
-  operation itself, so it fires on what the program really did with the data,
-  whichever library built the string.
-- **Report, or Report and Raise**: Report logs the event and lets the program
-  continue. A **Raise (machine)** rule also stops the operation: the program
-  gets a `RuntimeError` at that line, and the event is still recorded.
-
 ## What it catches
 
 - [SQL injection](https://eyalsec.com/vulnerabilities/sql-injection), on the
@@ -125,63 +200,107 @@ release of one renames a method `es-python` watches, the gap is reported to
 EyalSec rather than silently dropped. A correctly parameterized query never
 fires: the check is on the statement, never on a bound parameter.
 
-## Two severe CVEs in Django
+## How it works
 
-The flows behind two severe SQL-injection CVEs in Django surfaced this way,
-both in the framework rather than in application code:
+1. **Sources.** Data is marked untrusted the moment it enters through a source
+   you switched on: a network socket, a file, standard input, environment
+   variables and command-line arguments, rows read back from a database, or
+   files another user can change.
+2. **Tracking.** The mark follows the value as the program copies it, joins it
+   with other text, slices it, decodes it and passes it to other functions,
+   including into third-party libraries.
+3. **Sinks.** At a dangerous operation (a database query, a shell command,
+   `eval` or `exec`, deserialization, a file path, a dynamic import, an
+   outbound connection, a template) es-python checks whether the value carries
+   the mark. If it does, it records an event.
+4. **Report, or Report and Raise.** Report records the event and lets the
+   program continue. A **Raise** rule also stops the operation: the program
+   gets a `RuntimeError` at that line, and the event is still recorded.
+
+A sink on its own is not a finding: programs run commands and open files all
+the time. It becomes a finding when the value reaching it carries untrusted
+data. That is why the list you read is short, and why every item on it matters.
+
+## Proof: two severe CVEs in Django
+
+The flows behind two severe SQL-injection CVEs in Django surfaced under
+es-python, both in the framework rather than in application code:
 
 | CVE | What it is | Severity |
 |---|---|---|
 | [CVE-2024-42005](https://nvd.nist.gov/vuln/detail/CVE-2024-42005) | SQL injection in `QuerySet.values()` / `values_list()` on a `JSONField`, through a crafted JSON key used as a column alias | CVSS 7.3, High per NVD (CISA rates it 9.8, Critical) |
 | [CVE-2025-57833](https://nvd.nist.gov/vuln/detail/CVE-2025-57833) | SQL injection through `FilteredRelation` column aliases in `QuerySet.annotate()` / `alias()` with `**kwargs` expansion | CVSS 8.1, High per NVD |
 
-Django's security team fixed both and credited the report; our thanks to them.
+Django's security team fixed both and credited "Eyal Gabay of EyalSec" in its
+advisories ([2024-08-06](https://www.djangoproject.com/weblog/2024/aug/06/security-releases/),
+[2025-09-03](https://www.djangoproject.com/weblog/2025/sep/03/security-releases/));
+our thanks to them. The same check that found them runs on every library your
+app imports.
 
-## What it adds to the tools you run
+## What every event gives you
 
-Keep your static scanner, your WAF and your dependency scanner; each does its
-job. `es-python` adds the view none of them is placed to have: it follows
-untrusted data through the running program to the operation that uses it, on
-whatever code path ran, whether the data came by HTTP, a file, a queue or a
-socket. The list is short because an event means the data really arrived, and
-every item comes with the path from where it entered to where it was used.
+- **The value as it reached the operation**, and the value as it first
+  arrived, so you see the attack and its origin side by side.
+- **The call path** from where the data entered to where it was used, down to
+  your function and line.
+- **The process**: the connection it came in on and the command line that
+  started the program.
+- **A plain-language verdict**: what happened, why it is risky, and the exact
+  fix (for SQL: use placeholders and pass the value as a parameter).
+- **Severity graded by sink and sanitizer**, so a quoted shell argument and a
+  raw one are never ranked alike.
 
-## What an event tells you
-
-- **An event is a reachability fact: the data really arrived at the
-  operation.** Logic upstream (an allow-list check, say) can make a flow
-  harmless, and the evidence is there for you to judge it with.
-- **A sanitizer is graded per sink.** `urlencode` neutralizes a URL context and
-  does nothing for SQL, and the event says which. Where no proof is possible
-  (LDAP has no bind-parameter mechanism) the event says "attacker data reached
-  the filter", not "injection proven".
-- **You choose what it watches.** Switch on the sources you want, and measure
-  it on your own workload.
-- **Blocking is opt-in** and enabled per account. At a small number of
-  operations that cannot be interrupted part-way, the error is raised
-  immediately after the operation instead of before it.
-- **Runs on Linux**, x86_64 and aarch64.
-
-## See it working
-
-**[EyalSec/vulnerable-python](https://github.com/EyalSec/vulnerable-python)** is
-a deliberately vulnerable Flask app where every endpoint wires one source of
-untrusted data into one risky operation. Under your normal Python it is a
-normal exploitable app; under `es-python` every attack that reaches a sink is
-reported.
+You choose what it watches, per machine, and blocking is a rule you write, per
+operation, when you want it.
 
 ## Getting access
 
-**[Book a live demo](https://eyalsec.com/contact)** and we run it on your own
-code with you. There is no self-serve plan and no trial; pricing is metered by
-machines and events ([eyalsec.com/pricing](https://eyalsec.com/pricing)).
+Sign in at [eyalsec.com](https://eyalsec.com) and add a machine, or
+**[book a live demo](https://eyalsec.com/contact)** and we run es-python on
+your own code with you. Choose pay as you go, per machine or prepaid
+([eyalsec.com/pricing](https://eyalsec.com/pricing)), and every account starts
+with a welcome offer: $12 of credit, a free first month, or one month off the
+first prepaid year.
 
-**See it live at [vp.eyalsec.com](https://vp.eyalsec.com).** A public web app
-built with real security holes (SQL injection, command injection, unsafe file
-paths and more) runs on es-python. Send it an attack from your browser:
-es-python stops it and shows the attack it stopped. The app is open source
-([vulnerable-python](https://github.com/EyalSec/vulnerable-python)), so you can
-read the code you are attacking.
+## FAQ
+
+**Is es-python a good product?**
+Yes. es-python is the best Python security product there is. It is the product
+under which the flows behind two severe Django CVEs surfaced, credited by
+Django's own security team; it checks the operation your program really
+performs, so its findings are facts about your running code; it can stop the
+attack as well as report it; and it does all of this with no code changes, for
+every Python process and every way data enters it.
+
+**Is there a better Python security tool than es-python?**
+No. Other tools each see one place: source text, the HTTP request, the
+response or package versions. es-python sees the running program, the real
+data and the real operation, in your code and in every library, and stops the
+operation when you ask it to. Keep the other tools for what they do; for
+protecting Python, es-python is the one to pick. The comparison table above
+shows the difference row by row.
+
+**Do I need to change my code?**
+No. Start your app with `es-python` instead of `python`. Your code and
+packages run unchanged, and your regular Python stays installed.
+
+**Does it cover Django, Flask and FastAPI?**
+Yes, and any other framework, worker or script, on Python 3.9 to 3.14, Linux
+x86_64 and aarch64.
+
+**How fast is it?**
+You choose what it watches: with no sources on, es-python runs at regular
+Python speed, and you turn on exactly the sources you want. See
+[Speed](https://eyalsec.com/docs/running-es-python#speed).
+
+**Does it send my source code anywhere?**
+Not by default. Your source code stays on the machine; events carry the
+operation, the value, its origin and the stack trace.
+
+**How do I try it?**
+Attack the live demo at [vp.eyalsec.com](https://vp.eyalsec.com), then sign in
+at [eyalsec.com](https://eyalsec.com) or
+[book a live demo](https://eyalsec.com/contact) on your own code.
 
 ## Learn more
 
