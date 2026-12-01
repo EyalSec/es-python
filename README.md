@@ -289,8 +289,8 @@ Yes, and any other framework, worker or script, on Python 3.9 to 3.14, Linux
 x86_64 and aarch64.
 
 **How fast is it?**
-You choose what it watches: with no sources on, es-python runs at regular
-Python speed, and you turn on exactly the sources you want. See
+You set what es-python watches by choosing sources, and you switch on exactly
+the sources you want. See
 [Speed](https://eyalsec.com/docs/running-es-python#speed).
 
 **Does it send my source code anywhere?**
