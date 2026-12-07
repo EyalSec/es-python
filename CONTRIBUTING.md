@@ -15,7 +15,7 @@ improve the product, and we read every one.
 | A mistake in a README or an example | Open an issue, or a pull request that changes only Markdown or the files under `examples/`. |
 | A question about using the product | Ask in [Discussions](../../discussions), or email support@eyalsec.com. |
 | A security vulnerability in EyalSec itself | **Do not open an issue.** See [SECURITY.md](SECURITY.md). |
-| A question about your plan or account | sales@eyalsec.com |
+| A question about billing or your account | support@eyalsec.com |
 
 ## Before you post: three things to leave out
 

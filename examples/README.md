@@ -33,5 +33,5 @@ blocks describe what each block holds in the example; exact values (paths,
 traces, counts) depend on your machine. Every block is explained in
 [Event detail](https://eyalsec.com/docs/event-detail).
 
-No access yet? Plans are set up with you:
+No access yet? Sign in and add a machine on your dashboard, or
 [book a live demo](https://eyalsec.com/contact).

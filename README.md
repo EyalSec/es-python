@@ -169,31 +169,31 @@ started the program. Five runnable walkthroughs (Flask, Django, FastAPI,
 
 ## What it catches
 
-- [SQL injection](https://eyalsec.com/vulnerabilities/sql-injection), on the
+- SQL injection, on the
   statement text of the drivers your app really uses: `sqlite3`, `psycopg2`,
   `psycopg` 3, `mysqlclient`, `mariadb`, `oracledb`, plus Django's `raw()` and
   `extra()`, SQLAlchemy's `text()`, asyncpg, aiomysql, mysql-connector,
   Cassandra and ClickHouse
-- [Command injection](https://eyalsec.com/vulnerabilities/command-injection):
+- Command injection:
   shell metacharacters, argument injection, environment and `PATH` tampering,
   Paramiko `exec_command`
-- [Path traversal](https://eyalsec.com/vulnerabilities/path-traversal),
+- Path traversal,
   null-byte injection, zip and tar extraction escapes
-- [Insecure deserialization](https://eyalsec.com/vulnerabilities/insecure-deserialization):
+- Insecure deserialization:
   `pickle`, `marshal`, PyYAML's unsafe loaders, jsonpickle
-- [Code injection](https://eyalsec.com/vulnerabilities/code-injection):
+- Code injection:
   `exec`, `eval`, `compile`, dynamic import
-- [SSRF](https://eyalsec.com/vulnerabilities/ssrf), checked on the address the
+- SSRF, checked on the address the
   program actually dials, so a redirect or an internal hostname still counts
-- [Server-side template injection](https://eyalsec.com/vulnerabilities/server-side-template-injection)
+- Server-side template injection
   (Jinja2, Django, Mako, Tornado), XXE, XPath and LDAP filter injection
-- [NoSQL injection](https://eyalsec.com/vulnerabilities/nosql-injection)
+- NoSQL injection
   (PyMongo, Redis `eval`, Neo4j Cypher), CRLF header injection, log forging
 - Unverified JWTs, weak hashes and KDFs, timing-unsafe comparison,
-  [predictable tokens](https://eyalsec.com/vulnerabilities/weak-randomness),
-  [hardcoded credentials](https://eyalsec.com/vulnerabilities/hardcoded-credentials)
+  predictable tokens,
+  hardcoded credentials
   reported where they leave the process, and
-  [code loaded from a file another user can write](https://eyalsec.com/vulnerabilities/untrusted-code-loading)
+  code loaded from a file another user can write
 
 Nineteen third-party libraries have checks of their own, and when a new
 release of one renames a method `es-python` watches, the gap is reported to
@@ -249,6 +249,12 @@ app imports.
   fix (for SQL: use placeholders and pass the value as a parameter).
 - **Severity graded by sink and sanitizer**, so a quoted shell argument and a
   raw one are never ranked alike.
+- **An answer to "Can it be exploited?"** for every input that can take the
+  same path, not just the request it saw: **Proven safe** only when EyalSec
+  holds a proof that covers every input, otherwise **Treat as exploitable**,
+  with a button that opens a rule to block that operation on the machine.
+  Filter the list by it to fix what matters first
+  ([how it decides](https://eyalsec.com/docs/event-detail#exploitable)).
 
 You choose what it watches, per machine, and blocking is a rule you write, per
 operation, when you want it.
@@ -258,9 +264,8 @@ operation, when you want it.
 Sign in at [eyalsec.com](https://eyalsec.com) and add a machine, or
 **[book a live demo](https://eyalsec.com/contact)** and we run es-python on
 your own code with you. Choose pay as you go, per machine or prepaid
-([eyalsec.com/pricing](https://eyalsec.com/pricing)), and every account starts
-with a welcome offer: $12 of credit, a free first month, or one month off the
-first prepaid year.
+([eyalsec.com/pricing](https://eyalsec.com/pricing)), and every account's
+first month is free.
 
 ## FAQ
 
@@ -306,10 +311,6 @@ at [eyalsec.com](https://eyalsec.com) or
 
 - **[Documentation](https://eyalsec.com/docs)**: install, run, read events,
   write rules, run it in CI and containers, use the API
-- **[Vulnerability guides](https://eyalsec.com/vulnerabilities)**: each
-  injection class in Python, and how to fix it
-- **[Research](https://eyalsec.com/research)**: write-ups on Python injection
-  and runtime detection
 - **[Security](https://eyalsec.com/security)**: what leaves your machine, and
   how it is protected
 

@@ -71,7 +71,5 @@ request data never becomes part of the statement, and the same request to
 
 ## Related
 
-- [SQL injection in Python](https://eyalsec.com/vulnerabilities/sql-injection)
-- [Securing a Django app against SQL injection](https://eyalsec.com/research/securing-a-django-app-against-sql-injection)
-- [The Block backend network attacks rule template](https://eyalsec.com/docs/rule-templates#block-backend),
+- [The Block attacks from the internet rule template](https://eyalsec.com/docs/rule-templates#block-internet),
   which blocks query text built from a request, `sql raw` included

@@ -128,7 +128,6 @@ validation is what keeps it out.
 
 ## Related
 
-- [Command injection in Python](https://eyalsec.com/vulnerabilities/command-injection)
 - [Ready-made rule templates](https://eyalsec.com/docs/rule-templates#ready-made),
   including one for blocking critical attacks
 - The runnable file: [`subprocess_command_injection.py`](subprocess_command_injection.py)

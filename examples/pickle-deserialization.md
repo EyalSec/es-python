@@ -116,6 +116,4 @@ arbitrary classes from the JSON would bring the same problem back.
 
 ## Related
 
-- [Insecure deserialization in Python](https://eyalsec.com/vulnerabilities/insecure-deserialization)
-- [Code injection in Python](https://eyalsec.com/vulnerabilities/code-injection)
 - The runnable file: [`pickle_deserialization.py`](pickle_deserialization.py)

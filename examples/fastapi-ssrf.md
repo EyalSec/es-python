@@ -81,6 +81,4 @@ stronger than a check at each call site.
 
 ## Related
 
-- [SSRF in Python](https://eyalsec.com/vulnerabilities/ssrf)
-- [SSRF in Python services](https://eyalsec.com/research/ssrf-in-python-services)
-- [The Block backend network attacks rule template](https://eyalsec.com/docs/rule-templates#block-backend)
+- [The Block attacks from the internet rule template](https://eyalsec.com/docs/rule-templates#block-internet)

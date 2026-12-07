@@ -110,7 +110,7 @@ differ. Every block is described in
 
 Report mode records the flow and lets the query run. To stop it, add a rule in
 **Configure** with the pattern `^sqlite execute$` and the mode
-**Raise (machine)** (Raise must be enabled on your account). Within about 30
+**Raise (machine)**. Within about 30
 seconds the running app picks it up. The same request then gets a
 `RuntimeError` at the `execute` call instead of running the query, of the form:
 
@@ -146,7 +146,6 @@ is no request data in the statement for this check to report.
 
 ## Related
 
-- [SQL injection in Python](https://eyalsec.com/vulnerabilities/sql-injection)
 - [Taint sources](https://eyalsec.com/docs/taint-sources): what **socket** and
   the other sources mark
 - The runnable file: [`flask_sql_injection.py`](flask_sql_injection.py)
