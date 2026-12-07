@@ -86,7 +86,7 @@ have: the running program, the real data and the real operation.
 | | **es-python** | Static scanning (SAST) | WAF / edge filter | DAST / fuzzing | Dependency scanning (SCA) |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Sees the operation the program really performed, with the real data | **Yes** | Reads source before it runs | Sees the HTTP request | Sees the response | Sees package versions |
-| Follows a value through decoding, joining and runtime dispatch | **Yes** | Pattern-based | Sees the wire form | From outside | Not its purpose |
+| Follows a value through decoding, joining and runtime dispatch | **Yes**, as it runs | Models it from source | Sees the wire form | From outside | Not its purpose |
 | Covers input from files, queues, sockets, env and the database | **Yes** | Where modelled | HTTP only | What it sends | Not its purpose |
 | Finds flaws in your own code and in libraries with no advisory | **Yes** | Your code | n/a | Black box | Known CVEs |
 | Stops the dangerous operation at runtime | **Yes** | Reports | Blocks requests by shape | Reports | Reports |
