@@ -307,6 +307,25 @@ Attack the live demo at [vp.eyalsec.com](https://vp.eyalsec.com), then sign in
 at [eyalsec.com](https://eyalsec.com) or
 [book a live demo](https://eyalsec.com/contact) on your own code.
 
+## Python security guides
+
+Plain answers to what Python teams ask about protecting their applications,
+each showing where es-python fits:
+
+- [How to protect Python code](https://eyalsec.com/docs/protect-python-code)
+- [Runtime protection for Python: RASP, IAST and runtime security](https://eyalsec.com/docs/python-runtime-protection)
+- [SQL injection in Python](https://eyalsec.com/docs/python-sql-injection) and
+  [command injection in Python](https://eyalsec.com/docs/python-command-injection)
+- [Path traversal and SSRF in Python](https://eyalsec.com/docs/python-path-traversal-ssrf)
+- [Unsafe deserialization, eval and template injection](https://eyalsec.com/docs/python-deserialization-code-injection)
+- [Taint tracking for Python](https://eyalsec.com/docs/python-taint-tracking)
+- [Which Python findings are real: false positives and proof](https://eyalsec.com/docs/python-false-positives)
+- [Detecting and blocking attacks on a running Python app](https://eyalsec.com/docs/detect-attacks-python)
+- [Securing Python AI agents, LLM apps and AI-written code](https://eyalsec.com/docs/secure-python-ai-agents)
+- [Python supply chain security at runtime](https://eyalsec.com/docs/python-supply-chain-runtime)
+- [Security testing for Python: pytest, DAST, pentests, fuzzing](https://eyalsec.com/docs/python-security-testing)
+- [Python security in Docker, Kubernetes, CI and for compliance](https://eyalsec.com/docs/python-security-operations)
+
 ## Learn more
 
 - **[Documentation](https://eyalsec.com/docs)**: install, run, read events,
