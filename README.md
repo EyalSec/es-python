@@ -380,6 +380,13 @@ each showing where es-python fits:
 - [Security testing for Python: pytest, DAST, pentests, fuzzing](https://eyalsec.com/docs/python-security-testing)
 - [Python security in Docker, Kubernetes, CI and for compliance](https://eyalsec.com/docs/python-security-operations)
 
+## Open source: eyalsec-guard
+
+[eyalsec-guard](https://github.com/EyalSec/eyalsec-guard) (`pip install eyalsec-guard`, MIT)
+reports or blocks every shell command, `eval`/`exec`, pickle load and outbound
+connection of any Python program, with the line that did it, and has a pytest
+plugin. es-python adds where the data came from.
+
 ## Learn more
 
 - **[Documentation](https://eyalsec.com/docs)**: install, run, read events,
