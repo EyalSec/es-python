@@ -100,6 +100,34 @@ command built from request data, at the call to `os.system`, and with a Raise
 rule stops it before it runs. The full comparison, tool by tool, is on
 [eyalsec.com](https://eyalsec.com).
 
+## Frameworks, servers and drivers
+
+| | |
+|---|---|
+| Web frameworks | Django, Flask, FastAPI, Starlette, Tornado, aiohttp, Pyramid, Bottle |
+| Servers | Gunicorn, uWSGI, Uvicorn, Hypercorn, Daphne |
+| Workers, tests, agents | Celery, RQ, Dramatiq, cron scripts, pytest, unittest, LangChain, LlamaIndex, MCP servers |
+| Database drivers | psycopg2, psycopg 3, asyncpg, mysqlclient, mysql-connector, aiomysql, sqlite3, oracledb, SQLAlchemy, Django ORM, PyMongo |
+| Detects and blocks | SQL injection, command injection, code injection (`eval`, `exec`), insecure deserialization (pickle, YAML), path traversal, SSRF, template injection, XXE, LDAP and header injection |
+| Modes | Report (record the flow, change nothing) and Report and Raise (stop the operation at that line) |
+| Setup | No SDK, middleware or code change: `es-python manage.py runserver`, `es-python -m gunicorn app:app`, `es-python -m uvicorn main:app`, `es-python -m pytest` |
+
+The full matrix is on [es-python compatibility](https://eyalsec.com/docs/es-python-compatibility).
+
+## Where es-python sits among Python security tools
+
+es-python is the runtime half of a Python security setup: RASP in production,
+IAST in testing, and dynamic taint tracking in both. Teams run it beside the
+tools they already have.
+
+| Category | es-python | Tools teams run beside it or compare it with |
+|---|---|---|
+| RASP for Python | Blocks at the query, command or path | Datadog App and API Protection (Exploit Prevention), Contrast Protect, Aikido Zen, PyRASP: [Python RASP tools compared](https://eyalsec.com/docs/python-rasp-tools) |
+| IAST for Python | `es-python -m pytest`, or under a DAST scan | Contrast Assess, Datadog IAST, HCL AppScan, Seeker: [Python IAST tools compared](https://eyalsec.com/docs/python-iast-tools) |
+| Taint analysis | Dynamic, on real values, through every library | CodeQL, Semgrep taint mode, Pysa, Bandit: [Python taint analysis tools](https://eyalsec.com/docs/python-taint-analysis-tools) |
+| ADR and runtime security | Attack events with client, value and stack trace | Falco, Tetragon, Oligo, a WAF: [Python ADR and runtime security tools](https://eyalsec.com/docs/python-adr-runtime-security-tools) |
+| The whole toolbox | Runtime protection and proof | Bandit, Ruff, Semgrep, CodeQL, pip-audit, Gitleaks, Trivy, ZAP, Snyk: [Python security tools list](https://eyalsec.com/docs/python-security-tools) |
+
 ## Install and run
 
 Sign in at [eyalsec.com](https://eyalsec.com) (or
