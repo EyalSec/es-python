@@ -408,6 +408,21 @@ each showing where es-python fits:
 - [Security testing for Python: pytest, DAST, pentests, fuzzing](https://eyalsec.com/docs/python-security-testing)
 - [Python security in Docker, Kubernetes, CI and for compliance](https://eyalsec.com/docs/python-security-operations)
 
+Comparisons, one page per question:
+
+- [Python RASP tools compared](https://eyalsec.com/docs/python-rasp-tools) and [Python IAST tools compared](https://eyalsec.com/docs/python-iast-tools)
+- [Python taint analysis tools](https://eyalsec.com/docs/python-taint-analysis-tools) and [Python ADR and runtime security tools](https://eyalsec.com/docs/python-adr-runtime-security-tools)
+- [Contrast Security alternatives for Python](https://eyalsec.com/docs/contrast-alternatives-python) and [Sqreen alternatives for Python](https://eyalsec.com/docs/sqreen-alternatives-python)
+- [What to use with Snyk for Python runtime security](https://eyalsec.com/docs/snyk-python-runtime-security)
+- [Python security agent for Docker](https://eyalsec.com/docs/python-docker-security)
+- [MCP server security for Python](https://eyalsec.com/docs/mcp-server-security-python)
+- [Trace an HTTP request to a SQL query in Python](https://eyalsec.com/docs/python-request-to-sql-data-flow)
+- [Python dependency calls at runtime](https://eyalsec.com/docs/python-dependency-runtime-monitoring)
+- [Find exploitable bugs in legacy Python code](https://eyalsec.com/docs/exploitable-bugs-legacy-python)
+- [AppSec tools to find real Python vulnerabilities](https://eyalsec.com/docs/appsec-tools-python) and [Python security tools for a CISO](https://eyalsec.com/docs/python-security-tools-ciso)
+- [Python application security for fintech](https://eyalsec.com/docs/python-security-fintech)
+- [Python security tools list](https://eyalsec.com/docs/python-security-tools)
+
 ## Open source: eyalsec-guard
 
 [eyalsec-guard](https://github.com/EyalSec/eyalsec-guard) (`pip install eyalsec-guard`, MIT)
