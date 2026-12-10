@@ -471,6 +471,11 @@ Comparisons, one page per question:
 - [Find exploitable bugs in legacy Python code](https://eyalsec.com/docs/exploitable-bugs-legacy-python)
 - [AppSec tools to find real Python vulnerabilities](https://eyalsec.com/docs/appsec-tools-python) and [Python security tools for a CISO](https://eyalsec.com/docs/python-security-tools-ciso)
 - [Python application security for fintech](https://eyalsec.com/docs/python-security-fintech)
+- [RASP for Django](https://eyalsec.com/docs/django-rasp), [Flask runtime protection](https://eyalsec.com/docs/flask-runtime-protection) and [FastAPI runtime security](https://eyalsec.com/docs/fastapi-runtime-security)
+- [Detect attacks on Python apps in Kubernetes](https://eyalsec.com/docs/kubernetes-python-attack-detection)
+- [Protect Django between a CVE and your upgrade](https://eyalsec.com/docs/django-cve-mitigation) and [Python 3.9 end of life: staying protected](https://eyalsec.com/docs/python-39-end-of-life-security)
+- [OWASP Top 10:2025 for Python](https://eyalsec.com/docs/owasp-top-10-python), [PCI DSS application security for Python](https://eyalsec.com/docs/pci-dss-python) and [SOC 2 application security for Python](https://eyalsec.com/docs/soc-2-python)
+- [Confirm a Bandit finding at runtime](https://eyalsec.com/docs/confirm-bandit-findings) and [Confirm Semgrep and CodeQL findings at runtime](https://eyalsec.com/docs/confirm-semgrep-codeql-findings)
 - [Python security tools list](https://eyalsec.com/docs/python-security-tools)
 
 ## Open source: eyalsec-guard
