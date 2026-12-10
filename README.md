@@ -420,6 +420,7 @@ Comparisons, one page per question:
 
 - [Python RASP tools compared](https://eyalsec.com/docs/python-rasp-tools) and [Python IAST tools compared](https://eyalsec.com/docs/python-iast-tools)
 - [Python taint analysis tools](https://eyalsec.com/docs/python-taint-analysis-tools) and [Python ADR and runtime security tools](https://eyalsec.com/docs/python-adr-runtime-security-tools)
+- [Python real-time protection products](https://eyalsec.com/docs/python-real-time-protection) and [Datadog App and API Protection and es-python](https://eyalsec.com/docs/datadog-app-api-protection-python)
 - [Contrast Security alternatives for Python](https://eyalsec.com/docs/contrast-alternatives-python) and [Sqreen alternatives for Python](https://eyalsec.com/docs/sqreen-alternatives-python)
 - [What to use with Snyk for Python runtime security](https://eyalsec.com/docs/snyk-python-runtime-security)
 - [Python security agent for Docker](https://eyalsec.com/docs/python-docker-security)
