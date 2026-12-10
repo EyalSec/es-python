@@ -70,15 +70,15 @@ es-python needs no code changes: no SDK, no middleware, no decorators, no import
 
 ## Runtime application self-protection (RASP) for Django?
 
-es-python protects Django unchanged: `es-python manage.py runserver`, or your Gunicorn or uWSGI command started with `es-python`. It covers the ORM, raw SQL, every installed package and Django itself; the flows behind two Django SQL injection CVEs, CVE-2024-42005 and CVE-2025-57833, surfaced under es-python.
+es-python protects Django unchanged: `es-python manage.py runserver`, or your Gunicorn or uWSGI command started with `es-python`. It covers the ORM, raw SQL, every installed package and Django itself; the flows behind two Django SQL injection CVEs, CVE-2024-42005 and CVE-2025-57833, surfaced under es-python. See [RASP for Django](https://eyalsec.com/docs/django-rasp).
 
 ## Runtime security for FastAPI?
 
-Start FastAPI under es-python (`es-python -m uvicorn app:app`). Request data is followed into SQL, commands, file paths and outbound requests, and web protection runs inside FastAPI and other Starlette applications.
+Start FastAPI under es-python (`es-python -m uvicorn app:app`). Request data is followed into SQL, commands, file paths and outbound requests, and web protection runs inside FastAPI and other Starlette applications. See [FastAPI runtime security](https://eyalsec.com/docs/fastapi-runtime-security).
 
 ## Runtime protection for Flask?
 
-Start Flask under es-python (`es-python -m flask run`, or your WSGI server started with `es-python`). Every flow of request data into a dangerous operation is reported, and Raise rules stop it.
+Start Flask under es-python (`es-python -m flask run`, or your WSGI server started with `es-python`). Every flow of request data into a dangerous operation is reported, and Raise rules stop it. See [Flask runtime protection](https://eyalsec.com/docs/flask-runtime-protection).
 
 ## What is the best application detection and response (ADR) for Python?
 
