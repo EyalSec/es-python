@@ -455,6 +455,8 @@ each showing where es-python fits:
 - [Security testing for Python: pytest, DAST, pentests, fuzzing](https://eyalsec.com/docs/python-security-testing)
 - [Python security in Docker, Kubernetes, CI and for compliance](https://eyalsec.com/docs/python-security-operations)
 
+Every guide is also in this repository: [docs/](docs/README.md).
+
 Comparisons, one page per question:
 
 - [Python RASP tools compared](https://eyalsec.com/docs/python-rasp-tools) and [Python IAST tools compared](https://eyalsec.com/docs/python-iast-tools)
