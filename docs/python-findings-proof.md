@@ -14,11 +14,11 @@ Keep the static scan and use es-python to confirm which findings untrusted data 
 
 ## How do I confirm a Bandit finding is real?
 
-Exercise the flagged line under es-python with tests or a scanner. If outside data reaches it, there is an event with the value and source; that is your confirmation.
+Exercise the flagged line under es-python with tests or a scanner. If outside data reaches it, there is an event with the value and source; that is your confirmation. [Confirm a Bandit finding at runtime](https://eyalsec.com/docs/confirm-bandit-findings) maps each Bandit rule to its event.
 
 ## How do I confirm a Semgrep finding in Python is exploitable?
 
-Run the path under es-python. Each event answers **Can it be exploited?**: "Changed by this request" means the input changed the structure of the query or command.
+Run the path under es-python. Each event answers **Can it be exploited?**: "Changed by this request" means the input changed the structure of the query or command. See [Confirm Semgrep and CodeQL findings at runtime](https://eyalsec.com/docs/confirm-semgrep-codeql-findings).
 
 ## How do I prioritize Python security findings?
 
