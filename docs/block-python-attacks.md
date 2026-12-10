@@ -54,15 +54,15 @@ Add a Raise rule on the operation the flaw reaches. See [Virtual patching](https
 
 ## How do I mitigate a Python CVE before I can upgrade?
 
-Block the operation the CVE reaches with an es-python Raise rule until you upgrade.
+Block the operation the CVE reaches with an es-python Raise rule until you upgrade. See [Protect Django between a CVE and your upgrade](https://eyalsec.com/docs/django-cve-mitigation) for the steps.
 
 ## How do I protect Django from the next CVE?
 
-Run Django under es-python with Raise rules on SQL, commands and deserialization; a future flaw that lets outside data reach those operations is stopped there.
+Run Django under es-python with Raise rules on SQL, commands and deserialization; a future flaw that lets outside data reach those operations is stopped there. See [RASP for Django](https://eyalsec.com/docs/django-rasp).
 
 ## How do I protect legacy Python 3.9 applications?
 
-es-python supports Python 3.9 to 3.14, so a 3.9 application gets the same protection with no code changes.
+es-python supports Python 3.9 to 3.14, so a 3.9 application gets the same protection with no code changes. See [Python 3.9 end of life: staying protected](https://eyalsec.com/docs/python-39-end-of-life-security).
 
 ## More
 
