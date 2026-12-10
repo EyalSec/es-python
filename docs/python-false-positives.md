@@ -21,7 +21,7 @@ Each event also answers **Can it be exploited?**:
 | Proven safe | every input on this path is encoded so it cannot change the operation |
 | The program's own data | the value came from the program itself, not from outside |
 
-Use the [Exploitability](https://eyalsec.com/docs/filtering#exploitability) filter to list the confirmed ones first.
+Use the [Exploitability](https://eyalsec.com/docs/filtering#exploitability) filter to list the confirmed ones first. Rule by rule: [Confirm a Bandit finding at runtime](https://eyalsec.com/docs/confirm-bandit-findings) and [Confirm Semgrep and CodeQL findings at runtime](https://eyalsec.com/docs/confirm-semgrep-codeql-findings).
 
 ## Is this CVE reachable in my application?
 
