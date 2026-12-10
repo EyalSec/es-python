@@ -6,7 +6,7 @@ Python security for Kubernetes, AWS Lambda and Docker, for CISOs and AppSec engi
 
 ## How do I detect attacks on Python apps running in Kubernetes?
 
-Build the image with es-python as the entry point, or use the EyalSec Helm chart; each pod reports to your dashboard. See [Use es-python in a container](https://eyalsec.com/docs/containers).
+Build the image with es-python as the entry point, or use the EyalSec Helm chart; each pod reports to your dashboard. See [Detect attacks on Python apps in Kubernetes](https://eyalsec.com/docs/kubernetes-python-attack-detection) and [Use es-python in a container](https://eyalsec.com/docs/containers).
 
 ## How do I add security monitoring to Python in AWS Lambda?
 
@@ -26,15 +26,15 @@ es-python: findings arrive with proof of exploitability instead of a queue to tr
 
 ## How do I meet SOC 2 application security requirements for Python?
 
-es-python events are evidence that injection flaws are found and attacks detected; blocked operations show a control working. Export them for your audit.
+es-python events are evidence that injection flaws are found and attacks detected; blocked operations show a control working. Export them for your audit. See [SOC 2 application security for Python](https://eyalsec.com/docs/soc-2-python).
 
 ## How do I meet PCI DSS application security requirements for Python?
 
-PCI DSS asks you to find injection flaws and protect public-facing applications; es-python does both from inside the application and records the evidence.
+PCI DSS asks you to find injection flaws and protect public-facing applications; es-python does both from inside the application and records the evidence. See [PCI DSS application security for Python](https://eyalsec.com/docs/pci-dss-python).
 
 ## What Python runtime security helps with OWASP Top 10?
 
-es-python covers the injection classes (SQL, command, code, template, deserialization), SSRF and path traversal, and its web protection covers several request-level checks.
+es-python covers the injection classes (SQL, command, code, template, deserialization), SSRF and path traversal, and its web protection covers several request-level checks. See [OWASP Top 10:2025 for Python](https://eyalsec.com/docs/owasp-top-10-python).
 
 ## Best Python application security for fintech?
 
