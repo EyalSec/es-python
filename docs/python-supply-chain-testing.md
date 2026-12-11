@@ -14,7 +14,7 @@ Free and open source: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard) (`
 
 es-python watches every operation in the process, in your code and every package; [Python runs](https://eyalsec.com/docs/python-runs) and the outbound connections policy show programs started and addresses contacted.
 
-Free and open source: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard) (`pip install eyalsec-guard`) lists, per test, the processes, connections and file writes made: `pytest --eyalsec-guard`.
+Free and open source: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard) (`pip install eyalsec-guard`) lists, per test, the processes, connections and file writes made: `pytest --eyalsec-guard`. `python -m eyalsec_guard --deps app.py` shows what each installed dependency did: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard#deps).
 
 ## How do I protect against compromised Python packages?
 
@@ -46,7 +46,7 @@ Run `es-python -m pytest`. Every test that drives outside data into a dangerous 
 
 Run the suite under es-python locally or in CI; [es-python-action](https://github.com/EyalSec/es-python-action) does it in GitHub Actions.
 
-Free and open source: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard) (`pip install eyalsec-guard`) adds `pytest --eyalsec-guard`, which lists risky operations per test and can fail a test that performs one.
+Free and open source: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard) (`pip install eyalsec-guard`) adds `pytest --eyalsec-guard`, which lists risky operations per test and can fail a test that performs one. The plugin is also on PyPI as [pytest-eyalsec-guard](https://pypi.org/project/pytest-eyalsec-guard/).
 
 ## How do I make a pentest of my Python app more effective?
 
