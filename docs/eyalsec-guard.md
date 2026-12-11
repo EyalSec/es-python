@@ -14,7 +14,11 @@ Use `python -m eyalsec_guard --block command,code app.py`, or call `eyalsec_guar
 
 ## How do I find out what a dependency does during my tests?
 
-Run `pytest --eyalsec-guard`: the summary lists the processes, connections and file writes each test made. `pytest --eyalsec-guard-block=command,network` fails any test that starts a process or connects out.
+Run `pytest --eyalsec-guard`: the summary lists the processes, connections and file writes each test made. `pytest --eyalsec-guard-block=command,network` fails any test that starts a process or connects out. The plugin is also on PyPI under its pytest name, [pytest-eyalsec-guard](https://pypi.org/project/pytest-eyalsec-guard/).
+
+## How do I see what each dependency did at runtime?
+
+Run the program or its tests with `--deps`: `python -m eyalsec_guard --deps app.py` or `pytest --eyalsec-guard-deps`. At exit it prints one block per installed dependency with the commands it ran, the hosts it contacted, the native libraries it loaded, the code it evaluated, the classes it unpickled and the files it touched. `--deps-json deps.json` writes the same report as a file you can diff in review or in CI.
 
 ## How do I catch a malicious pickle?
 
@@ -30,7 +34,7 @@ A malicious package usually starts a process, connects out or evaluates a string
 
 ## How do I monitor what a Python AI agent does at runtime?
 
-Start the agent with `python -m eyalsec_guard --log agent.jsonl agent.py`: every tool call that runs a command, evaluates code, loads a pickle or connects out is one JSON line with the line of code behind it.
+Start the agent with `python -m eyalsec_guard --log agent.jsonl agent.py`: every tool call that runs a command, evaluates code, loads a pickle or connects out is one JSON line with the line of code behind it. For LangChain and LangGraph, [langchain-eyalsec](https://github.com/EyalSec/langchain-eyalsec) (`pip install langchain-eyalsec`) applies the guard around tool calls as agent middleware. Runnable examples: [python-ai-agent-security-examples](https://github.com/EyalSec/python-ai-agent-security-examples).
 
 ## How does it work?
 
