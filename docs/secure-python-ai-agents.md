@@ -14,6 +14,8 @@ The model's answer arrives over the network, so es-python treats it as untrusted
 
 The ready-made [Block LLM and AI agent abuse](https://eyalsec.com/docs/rule-templates#block-llm) template does this in one step for services that run model output: it blocks every command started from the answer, code evaluation, unsafe YAML and deserialization, server-side templates, SQL through every driver, Cypher, XPath, MongoDB and Redis injection, and fetches to internal addresses. [Outbound connections](https://eyalsec.com/docs/outbound-connections) limits where an agent's fetch tools can connect, and [Python runs](https://eyalsec.com/docs/python-runs) lists every program an agent started, with its full command line.
 
+Open source: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard) (`pip install eyalsec-guard`) stops an agent from running shell commands or `eval` on model output. For LangChain and LangGraph, [langchain-eyalsec](https://github.com/EyalSec/langchain-eyalsec) (`pip install langchain-eyalsec`) applies the guard around tool calls as agent middleware. Runnable examples: [python-ai-agent-security-examples](https://github.com/EyalSec/python-ai-agent-security-examples).
+
 ## RAG pipelines and MCP servers
 
 A retrieval pipeline that reads documents from user-chosen paths, and an MCP server that exposes file, shell or HTTP tools, are covered the same way: switch on the sources that carry outside data (network input, files, standard input) and es-python reports any of it reaching a file outside the intended folder, a command or an internal address.
