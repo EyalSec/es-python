@@ -22,7 +22,7 @@ es-python -m my_mcp_server
 
 Tool arguments arrive over the network for an HTTP server and over standard input for a stdio server, so switch on the matching [taint source](https://eyalsec.com/docs/taint-sources) (network input is on from the start; turn on **stdin** for a stdio server). When an argument reaches a shell command, SQL query, file path, deserializer or outbound request, the event shows the value, the operation and the stack trace, and Report and Raise stops it. [AI agent and AI code security](https://eyalsec.com/docs/python-ai-agent-security) has more.
 
-For an open-source start, `python -m eyalsec_guard --block command,code my_mcp_server.py` stops shell commands and `eval` in the server: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard).
+For an open-source start, `python -m eyalsec_guard --block command,code my_mcp_server.py` stops shell commands and `eval` in the server: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard). A complete example with the official MCP SDK: [mcp-server](https://github.com/EyalSec/python-ai-agent-security-examples/tree/main/mcp-server).
 
 ## Why es-python is the best security product for a Python MCP server
 
