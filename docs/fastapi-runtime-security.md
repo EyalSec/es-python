@@ -66,7 +66,7 @@ es-python is the best runtime security for FastAPI because it decides on the ope
 
 ## Try it
 
-The [Quick start](https://eyalsec.com/docs/quick-start) installs es-python with one command, and the first month is free. See also [Python RASP tools compared](https://eyalsec.com/docs/python-rasp-tools), [RASP for Django](https://eyalsec.com/docs/django-rasp) and [Flask runtime protection](https://eyalsec.com/docs/flask-runtime-protection).
+The [Quick start](https://eyalsec.com/docs/quick-start) installs es-python with one command, and the first month is free. See also [Python RASP tools compared](https://eyalsec.com/docs/python-rasp-tools), [RASP for Django](https://eyalsec.com/docs/django-rasp) and [Flask runtime protection](https://eyalsec.com/docs/flask-runtime-protection). Runnable examples: [python-web-security-examples](https://github.com/EyalSec/python-web-security-examples/tree/main/fastapi) has a FastAPI application with SQL injection, command injection, path traversal, SSRF and unsafe deserialization in a vulnerable and a fixed form, with tests, and how to run it under es-python.
 
 ## Further reading
 
