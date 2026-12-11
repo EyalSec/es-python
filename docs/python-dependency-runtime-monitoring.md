@@ -9,7 +9,7 @@ A Python dependency can start processes, evaluate code, load pickles or connect 
 | Tool | What it shows |
 |------|---------------|
 | **es-python** (EyalSec) | Every dependency call that reached a shell command, SQL query, file path, deserializer or outbound connection with outside data, with the dependency's file and line, and can stop it |
-| eyalsec-guard (EyalSec, MIT) | Every command, `eval`, pickle load and connection a program makes, through Python audit hooks: `python -m eyalsec_guard app.py` |
+| eyalsec-guard (EyalSec, MIT) | Every command, `eval`, pickle load and connection a program makes, through Python audit hooks: `python -m eyalsec_guard app.py`. With `--deps`, one report per installed dependency |
 | OpenSSF Package Analysis | Behaviour of packages installed and imported in a sandbox, published for the ecosystem |
 | pip-audit | Known CVEs in installed versions |
 
