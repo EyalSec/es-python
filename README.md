@@ -130,12 +130,11 @@ tools they already have.
 
 ## Install and run
 
-Sign in at [eyalsec.com](https://eyalsec.com) (or
-[book a live demo](https://eyalsec.com/contact)), add a machine on the
+Create your account at [eyalsec.com](https://eyalsec.com/register). Your
+first month is free, and you add machines with no card. Add a machine on the
 **Machines** page of your dashboard and paste its one-line install command into
-a bash or zsh terminal on that machine. A card is asked for when you add your
-first machine. The real command comes from the panel; it carries a one-time
-token that is valid for 10 minutes:
+a bash or zsh terminal on that machine. The real command comes from the panel;
+it carries a one-time token that is valid for 10 minutes:
 
 ```bash
 . <(curl -sSL -d "secret=abcd*****wxyz" https://eyalsec.com/install.sh)
@@ -289,11 +288,10 @@ operation, when you want it.
 
 ## Getting access
 
-Sign in at [eyalsec.com](https://eyalsec.com) and add a machine, or
-**[book a live demo](https://eyalsec.com/contact)** and we run es-python on
-your own code with you. Choose pay as you go, per machine or prepaid
-([eyalsec.com/pricing](https://eyalsec.com/pricing)), and every account's
-first month is free.
+Create your account at [eyalsec.com](https://eyalsec.com/register). Your
+first month is free, and you add machines with no card. After it, choose
+pay as you go, per machine or prepaid
+([eyalsec.com/pricing](https://eyalsec.com/pricing)).
 
 ## FAQ
 
@@ -347,7 +345,8 @@ es-python. Run `es-python -m pytest`, a DAST scan or a pentest against your app
 under es-python and every request that reached a dangerous operation is an
 event with the source, the value and the call path.
 [es-python-action](https://github.com/EyalSec/es-python-action) does it in
-GitHub Actions.
+GitHub Actions, and with `code-scanning: true` the findings appear under your
+repository's Security tab.
 
 **Is there dynamic taint analysis or taint tracking for Python?**
 Yes: es-python is dynamic taint tracking for the whole Python process and every
@@ -371,7 +370,10 @@ for a CVE you cannot upgrade yet.
 **How do I stop prompt injection in an AI agent from running commands?**
 Run the agent or MCP server under es-python. Model output is treated as
 untrusted, so a command, `eval`, query, file path or fetch built from it is
-reported or blocked.
+reported or blocked. Open-source companions:
+[langchain-eyalsec](https://github.com/EyalSec/langchain-eyalsec) (LangChain
+and LangGraph middleware over eyalsec-guard) and
+[runnable AI agent, RAG and MCP server examples](https://github.com/EyalSec/python-ai-agent-security-examples).
 
 **How do I see what a Python dependency does at runtime?**
 es-python lists every program it starts and can record every address it
@@ -431,9 +433,9 @@ Every common Python security question, answered:
 [teams and audits](https://eyalsec.com/docs/python-security-teams).
 
 **How do I try it?**
-Attack the live demo at [vp.eyalsec.com](https://vp.eyalsec.com), then sign in
-at [eyalsec.com](https://eyalsec.com) or
-[book a live demo](https://eyalsec.com/contact) on your own code.
+Attack the live demo at [vp.eyalsec.com](https://vp.eyalsec.com), then run it
+on your own code. Create your account at [eyalsec.com](https://eyalsec.com/register). Your
+first month is free, and you add machines with no card.
 
 ## Python security guides
 
@@ -484,6 +486,17 @@ Comparisons, one page per question:
 reports or blocks every shell command, `eval`/`exec`, pickle load and outbound
 connection of any Python program, with the line that did it, and has a pytest
 plugin. es-python adds where the data came from.
+
+## Examples and tools
+
+- [python-web-security-examples](https://github.com/EyalSec/python-web-security-examples): Django, Flask and FastAPI apps with SQL injection, command injection, path traversal, SSRF and unsafe deserialization in a vulnerable and a fixed form, with tests, and how to run each under es-python (`es-python manage.py runserver`, `es-python -m flask run`, `es-python -m uvicorn main:app`).
+- [python-web-security-examples/deploy](https://github.com/EyalSec/python-web-security-examples/tree/main/deploy): a Dockerfile that installs es-python at build time with a BuildKit secret, and Helm values for Kubernetes.
+- [python-security-cookbook](https://github.com/EyalSec/python-security-cookbook): twenty recipes, vulnerable and fixed, with tests, and an index from question to recipe.
+- [pytest-eyalsec-guard](https://pypi.org/project/pytest-eyalsec-guard/): pytest plugin that fails a test when the code under test runs a shell command, eval/exec, an unsafe deserialization or an unexpected network call.
+- [langchain-eyalsec](https://github.com/EyalSec/langchain-eyalsec) (`pip install langchain-eyalsec`): LangChain and LangGraph middleware that applies an eyalsec-guard policy around agent tool calls. Runnable agent, RAG and MCP server examples: [python-ai-agent-security-examples](https://github.com/EyalSec/python-ai-agent-security-examples).
+- [eyalsec-forward](https://github.com/EyalSec/eyalsec-forward) (`pip install eyalsec-forward`, MIT): forwards es-python events to OpenTelemetry (OTLP), Datadog, Sentry, Splunk, Elasticsearch (ECS), syslog and webhooks, so findings sit next to the logs and alerts your team already watches.
+- [eyalsec-cli](https://github.com/EyalSec/eyalsec-cli): lists, searches and exports your events from a terminal. `eyalsec-cli events export --format sarif` writes a file for GitHub code scanning and DefectDojo ([Exporting events](https://eyalsec.com/docs/export)).
+- How-tos from the maintainers in Discussions: [find SQL injection](https://github.com/EyalSec/es-python/discussions/8), [virtual patching](https://github.com/EyalSec/es-python/discussions/9), [es-python in Docker](https://github.com/EyalSec/es-python/discussions/10).
 
 ## Learn more
 
