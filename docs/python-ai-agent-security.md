@@ -8,7 +8,7 @@ How to stop prompt injection from running shell commands, secure tool calls and 
 
 Run the agent under es-python with Raise rules on commands, or the ready-made Block LLM and AI agent abuse template. The model's answer is treated as untrusted, so a command built from it is stopped. See [Securing Python AI agents](https://eyalsec.com/docs/secure-python-ai-agents).
 
-Free and open source: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard) (`pip install eyalsec-guard`) stops the agent from running shell commands or `eval`: `eyalsec_guard.install(block={"command", "code"})` at its entry point.
+Free and open source: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard) (`pip install eyalsec-guard`) stops the agent from running shell commands or `eval`: `eyalsec_guard.install(block={"command", "code"})` at its entry point. For LangChain and LangGraph, [langchain-eyalsec](https://github.com/EyalSec/langchain-eyalsec) (`pip install langchain-eyalsec`) applies the guard around tool calls as agent middleware. Runnable examples: [python-ai-agent-security-examples](https://github.com/EyalSec/python-ai-agent-security-examples).
 
 ## How do I secure tool calls in an AI agent?
 
