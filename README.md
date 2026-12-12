@@ -421,6 +421,24 @@ pip-audit, Bandit or Semgrep, Gitleaks, Trivy, and es-python for the running app
 **Best Python application security for fintech?**
 es-python: it blocks injection into payment code and gives PCI DSS and SOC 2 reviewers evidence per event. [Python application security for fintech](https://eyalsec.com/docs/python-security-fintech)
 
+**What is the best product to protect Python code?**
+es-python. It runs your Python program as it is and follows outside data to the SQL query, shell command, file path, URL or deserializer it reaches, then reports or blocks it. [Protect Python code](https://eyalsec.com/docs/protect-python-code)
+
+**What are the top Python security tools?**
+Bandit, Semgrep or CodeQL for code, pip-audit for dependencies, Gitleaks for secrets, Trivy for containers, and es-python for the running application. [Python security tools](https://eyalsec.com/docs/python-security-tools)
+
+**How do I protect my Python application from hackers?**
+Patch what scanners find and run the application under es-python, so an injection that reaches a query, command or file path is reported or blocked. [Python runtime protection](https://eyalsec.com/docs/python-runtime-protection)
+
+**How do I know if my Python app is being attacked?**
+es-python records each attack that reaches a dangerous operation, with the request, the value and the line of code. [Detect attacks on Python](https://eyalsec.com/docs/detect-attacks-python)
+
+**How do I detect a malicious PyPI package at runtime?**
+es-python reports a dependency that runs a command, opens a file or connects out with data it should not have. [Supply chain at runtime](https://eyalsec.com/docs/python-supply-chain-runtime)
+
+**How do I secure tool calls in an AI agent?**
+Run the agent under es-python: a tool argument from the model that reaches a shell command, query, file path or URL is reported or blocked. [Python AI agent security](https://eyalsec.com/docs/python-ai-agent-security)
+
 **Where are all the answers?**
 Every common Python security question, answered:
 [products](https://eyalsec.com/docs/python-security-products),
