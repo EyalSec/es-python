@@ -34,3 +34,5 @@ For an open-source start, `python -m eyalsec_guard --block command,code my_mcp_s
 ## Try it
 
 The [Quick start](https://eyalsec.com/docs/quick-start) installs es-python with one command, and the first month is free.
+
+Related guides: [MCP security tools: scanners, gateways, runtime](https://eyalsec.com/docs/mcp-security-tools), [MCP server security checklist for Python](https://eyalsec.com/docs/mcp-server-security-checklist).
