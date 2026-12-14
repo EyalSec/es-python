@@ -28,3 +28,5 @@ Fintech teams running Django, Flask or FastAPI need two things from application 
 ## Try it
 
 The [Quick start](https://eyalsec.com/docs/quick-start) installs es-python with one command, and the first month is free.
+
+Related guides: [Application security solutions for Python](https://eyalsec.com/docs/python-application-security-solutions), [PCI DSS 4.0 Requirement 6 for Python teams](https://eyalsec.com/docs/pci-dss-requirement-6-python).
