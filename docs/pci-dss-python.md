@@ -67,3 +67,5 @@ The standard references on this topic, from the people who maintain them:
 - [PCI DSS v4.0.1](https://www.pcisecuritystandards.org/document_library/), in the PCI Security Standards Council document library
 - [OWASP Top 10](https://owasp.org/Top10/), the standard list of web application risks
 - [OWASP Application Security Verification Standard](https://owasp.org/www-project-application-security-verification-standard/)
+
+Related guides: [PCI DSS 4.0 Requirement 6 for Python teams](https://eyalsec.com/docs/pci-dss-requirement-6-python).
