@@ -31,3 +31,5 @@ The standard references on this topic, from the people who maintain them:
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/), the risks of AI agents and the tools they call
 - [OWASP OS Command Injection Defense Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html)
 - [OWASP Top 10](https://owasp.org/Top10/), the standard list of web application risks
+
+Related guides: [LangChain human-in-the-loop and shell safety](https://eyalsec.com/docs/langchain-human-in-the-loop-security), [Using AI to find vulnerabilities in Python code](https://eyalsec.com/docs/ai-find-python-vulnerabilities), [AI code review, pentests and runtime proof](https://eyalsec.com/docs/ai-review-vs-pentest-vs-runtime).
