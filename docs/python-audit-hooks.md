@@ -27,3 +27,5 @@ No. An audit hook sees the operation and its arguments, not where the data came 
 ## Where can I see audit hooks catch real attacks?
 
 The [python-security-cookbook](https://github.com/EyalSec/python-security-cookbook) has runnable vulnerable and fixed code for command injection, `eval`, pickle and five more classes, with tests that use eyalsec-guard to show the attack happening.
+
+Related guides: [Python audit events reference for security](https://eyalsec.com/docs/python-audit-events).
