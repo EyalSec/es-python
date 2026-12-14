@@ -69,3 +69,5 @@ The standard references on this topic, from the people who maintain them:
 - [OWASP Top 10:2025](https://owasp.org/Top10/2025/), the list itself
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/), the control for each risk
 - [OWASP Application Security Verification Standard](https://owasp.org/www-project-application-security-verification-standard/)
+
+Related guides: [OWASP Top 10 2025: what changed for Python](https://eyalsec.com/docs/owasp-top-10-2025-changes-python).
