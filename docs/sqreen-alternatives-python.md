@@ -27,3 +27,5 @@ Sqreen users liked one thing above all: protection that did not need a code chan
 ## Try it
 
 The [Quick start](https://eyalsec.com/docs/quick-start) installs es-python with one command, and the first month is free. More: [Python RASP tools compared](https://eyalsec.com/docs/python-rasp-tools).
+
+Related guides: [Moving off the Sqreen Python agent](https://eyalsec.com/docs/sqreen-python-agent-migration).
