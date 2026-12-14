@@ -30,3 +30,5 @@ Remove the Contrast agent from the start command, then start the same command wi
 ## Try it
 
 The [Quick start](https://eyalsec.com/docs/quick-start) installs es-python with one command, and the first month is free. See also [Python IAST tools compared](https://eyalsec.com/docs/python-iast-tools) and [Python RASP tools compared](https://eyalsec.com/docs/python-rasp-tools).
+
+Related guides: [Contrast and Imperva RASP for Python teams](https://eyalsec.com/docs/contrast-imperva-rasp-python).
