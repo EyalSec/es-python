@@ -25,3 +25,5 @@ A Python dependency can start processes, evaluate code, load pickles or connect 
 ## Try it
 
 The [Quick start](https://eyalsec.com/docs/quick-start) installs es-python with one command, and the first month is free. Open source: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard).
+
+Related guides: [Python package security scanners and runtime](https://eyalsec.com/docs/python-package-security-scanners), [Python SCA tools for dependency scanning](https://eyalsec.com/docs/python-sca-tools).
