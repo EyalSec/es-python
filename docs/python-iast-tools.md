@@ -36,3 +36,5 @@ See [Security testing for Python](https://eyalsec.com/docs/python-security-testi
 ## Try it
 
 The [Quick start](https://eyalsec.com/docs/quick-start) installs es-python with one command, and the first month is free. Supported versions and drivers are on [es-python compatibility](https://eyalsec.com/docs/es-python-compatibility).
+
+Related guides: [What is IAST? Interactive testing for Python](https://eyalsec.com/docs/what-is-iast), [Datadog IAST for Python and es-python](https://eyalsec.com/docs/datadog-iast-python), [How to evaluate a Python taint tracking tool](https://eyalsec.com/docs/python-taint-tracking-benchmarks).
