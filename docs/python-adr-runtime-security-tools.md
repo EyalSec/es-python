@@ -50,3 +50,5 @@ Scanners such as Snyk, Semgrep, Bandit and pip-audit list what could be wrong be
 ## Try it
 
 The [Quick start](https://eyalsec.com/docs/quick-start) installs es-python with one command, and the first month is free.
+
+Related guides: [What is application detection and response?](https://eyalsec.com/docs/what-is-adr), [ADR vs RASP for Python applications](https://eyalsec.com/docs/adr-vs-rasp), [What is runtime security for Python?](https://eyalsec.com/docs/python-runtime-security).
