@@ -45,3 +45,5 @@ The standard references on this topic, from the people who maintain them:
 - [OWASP Top 10](https://owasp.org/Top10/), the standard list of web application risks
 - [OWASP Top 10 Proactive Controls](https://owasp.org/www-project-proactive-controls/)
 - [Python security considerations](https://docs.python.org/3/library/security_warnings.html), the standard library modules the Python docs flag
+
+Related guides: [Python code obfuscation tools compared](https://eyalsec.com/docs/python-obfuscation-tools).
