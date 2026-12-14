@@ -29,3 +29,5 @@ es-python needs no code change, covers Django, Flask, FastAPI, workers and scrip
 ## Try it
 
 The [Quick start](https://eyalsec.com/docs/quick-start) installs es-python with one command, and the first month is free. For CI, see [Run es-python in CI](https://eyalsec.com/docs/ci).
+
+Related guides: [Snyk and es-python in GitHub Actions](https://eyalsec.com/docs/snyk-and-es-python-github-actions).
