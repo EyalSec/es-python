@@ -35,3 +35,5 @@ The standard references on this topic, from the people who maintain them:
 - [OWASP Logging Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html)
 - [OWASP Top 10](https://owasp.org/Top10/), the standard list of web application risks
 - [OWASP Top 10 Proactive Controls](https://owasp.org/www-project-proactive-controls/)
+
+Related guides: [Security monitoring for Python on AWS Lambda](https://eyalsec.com/docs/aws-lambda-python-security), [Runtime security next to your Python APM agent](https://eyalsec.com/docs/python-apm-agent-security).
