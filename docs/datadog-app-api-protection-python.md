@@ -49,3 +49,5 @@ Yes, in both products. Under es-python the start commands are:
 ## Try it
 
 The [Quick start](https://eyalsec.com/docs/quick-start) installs es-python with one command, and the first month is free. See also [Python real-time protection products](https://eyalsec.com/docs/python-real-time-protection) and [Python RASP tools compared](https://eyalsec.com/docs/python-rasp-tools).
+
+Related guides: [Datadog Exploit Prevention and es-python](https://eyalsec.com/docs/datadog-exploit-prevention-python), [Datadog IAST for Python and es-python](https://eyalsec.com/docs/datadog-iast-python), [Runtime security next to your Python APM agent](https://eyalsec.com/docs/python-apm-agent-security).
