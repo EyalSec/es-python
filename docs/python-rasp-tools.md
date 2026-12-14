@@ -48,3 +48,5 @@ Ask each tool the same five questions: does it need code changes, does it check 
 ## Try it
 
 The [Quick start](https://eyalsec.com/docs/quick-start) installs es-python with one command, and the first month is free. For an open-source start, see [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard).
+
+Related guides: [What is RASP? Runtime self-protection for Python](https://eyalsec.com/docs/what-is-rasp), [How to add RASP to a Python app, step by step](https://eyalsec.com/docs/add-rasp-to-python-app), [Aikido Zen for Python and es-python](https://eyalsec.com/docs/aikido-zen-python), [PyRASP and es-python compared for Python](https://eyalsec.com/docs/pyrasp-python), [Contrast and Imperva RASP for Python teams](https://eyalsec.com/docs/contrast-imperva-rasp-python), [Datadog Exploit Prevention and es-python](https://eyalsec.com/docs/datadog-exploit-prevention-python), [ADR vs RASP for Python applications](https://eyalsec.com/docs/adr-vs-rasp).
