@@ -60,3 +60,5 @@ The standard references on this topic, from the people who maintain them:
 - [Status of Python versions](https://devguide.python.org/versions/), from the Python Developer's Guide
 - [PEP 596](https://peps.python.org/pep-0596/), the Python 3.9 release schedule
 - [What's New in Python](https://docs.python.org/3/whatsnew/index.html)
+
+Related guides: [Python 3.9 EOL on RHEL, Anaconda and Docker](https://eyalsec.com/docs/python-39-eol-rhel-anaconda).
