@@ -47,3 +47,5 @@ For code nobody on the team wrote, start it under es-python and exercise it: eve
 ## More
 
 [Python RASP tools compared](https://eyalsec.com/docs/python-rasp-tools), [Python IAST tools compared](https://eyalsec.com/docs/python-iast-tools), [Python taint analysis tools](https://eyalsec.com/docs/python-taint-analysis-tools), [Python ADR and runtime security tools](https://eyalsec.com/docs/python-adr-runtime-security-tools), and the community list [awesome-python-security](https://github.com/EyalSec/awesome-python-security).
+
+Related guides: [Python security software by category](https://eyalsec.com/docs/python-security-software-categories), [Python SAST tools compared side by side](https://eyalsec.com/docs/python-sast-tools), [Python SCA tools for dependency scanning](https://eyalsec.com/docs/python-sca-tools), [Python vulnerability scanners compared](https://eyalsec.com/docs/python-vulnerability-scanners), [Python DevSecOps tools for every stage](https://eyalsec.com/docs/python-devsecops-tools), [Application security solutions for Python](https://eyalsec.com/docs/python-application-security-solutions).
