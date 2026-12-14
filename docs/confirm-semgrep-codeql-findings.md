@@ -82,3 +82,5 @@ The standard references on this topic, from the people who maintain them:
 - [Semgrep taint mode](https://semgrep.dev/docs/writing-rules/data-flow/taint-mode/overview), from the Semgrep documentation
 - [CodeQL queries for Python](https://docs.github.com/en/code-security/code-scanning/managing-your-code-scanning-configuration/python-built-in-queries) and [Analyzing data flow in Python](https://codeql.github.com/docs/codeql-language-guides/analyzing-data-flow-in-python/), from GitHub
 - [SARIF](https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html), the OASIS standard for static analysis results
+
+Related guides: [Semgrep, Bandit and Pylint for Python security](https://eyalsec.com/docs/semgrep-bandit-pylint-python), [Python SAST tools compared side by side](https://eyalsec.com/docs/python-sast-tools).
