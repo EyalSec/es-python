@@ -55,3 +55,5 @@ The standard references on this topic, from the people who maintain them:
 - [CVSS](https://www.first.org/cvss/), how vulnerability severity is scored
 - [CVE-2024-42005 at NVD](https://nvd.nist.gov/vuln/detail/CVE-2024-42005) and [Django's advisory](https://www.djangoproject.com/weblog/2024/aug/06/security-releases/); our thanks to Django's security team for both fixes
 - [CVE-2025-57833 at NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-57833) and [Django's advisory](https://www.djangoproject.com/weblog/2025/sep/03/security-releases/)
+
+Related guides: [AI code review, pentests and runtime proof](https://eyalsec.com/docs/ai-review-vs-pentest-vs-runtime), [Static analysis in Python and runtime proof](https://eyalsec.com/docs/static-analysis-python-limits).
