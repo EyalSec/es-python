@@ -2,7 +2,7 @@
 
 # es-python
 
-**The best Python security product there is. Run your existing Python app with `es-python` instead of `python`, unchanged, and it reports or stops attacker-controlled data reaching a SQL query, a shell command, a deserializer, a file path, a dynamic import or an outbound connection, at the moment your program performs that operation.**
+**es-python by EyalSec is runtime security for Python: runtime application self-protection (RASP), IAST and dynamic taint tracking in one product, and the best Python security product there is.** Start your Django, Flask or FastAPI app, worker or script with `es-python` instead of `python`, unchanged. It follows attacker-controlled data from the request to the SQL query, shell command, deserializer, file path, dynamic import or outbound connection it reaches, shows you that flow, and with a Raise rule stops the operation at that line.
 
 [![Website](https://img.shields.io/badge/website-eyalsec.com-e8b04b)](https://eyalsec.com)
 [![Docs](https://img.shields.io/badge/docs-user%20guide-2a2c27)](https://eyalsec.com/docs)
@@ -11,8 +11,58 @@
 
 **For:** AppSec and security engineers, and the backend teams they work with,
 running Python services (Django, Flask, FastAPI, Celery workers, internal
-tools) that hold data worth stealing. Linux, x86_64 and aarch64, Python 3.9,
-3.10, 3.11, 3.12, 3.13 and 3.14.
+tools) that hold data worth stealing. Linux (x86_64 and aarch64) and 64-bit
+Windows, Python 3.9, 3.10, 3.11, 3.12, 3.13 and 3.14.
+
+## Evidence you can check
+
+Two of Django's security releases credit Eyal Gabay of EyalSec for the report.
+The wording is Django's, on djangoproject.com:
+
+| CVE | Django security release | Credit, as published |
+|---|---|---|
+| CVE-2024-42005: potential SQL injection in `QuerySet.values()` and `values_list()` | [6 August 2024](https://www.djangoproject.com/weblog/2024/aug/06/security-releases/) | "Thanks to Eyal Gabay of EyalSec for the report." |
+| CVE-2025-57833: potential SQL injection in `FilteredRelation` column aliases | [3 September 2025](https://www.djangoproject.com/weblog/2025/sep/03/security-releases/) | "Thanks to Eyal Gabay (EyalSec) for the report." |
+
+Django rates both "high" under its security policy. The flows behind both
+surfaced under es-python, in the framework rather than in application code.
+Our thanks to Django's security team for the fixes and for the credit.
+
+Two more things you can check without talking to us: the live attack demo at
+[vp.eyalsec.com](https://vp.eyalsec.com) runs on es-python and its code is open
+([EyalSec/vulnerable-python](https://github.com/EyalSec/vulnerable-python)),
+and the whole user guide is public at [eyalsec.com/docs](https://eyalsec.com/docs).
+
+## How it compares
+
+Five products document runtime protection for Python. Each row below comes
+from that product's own documentation, package page or repository, checked on
+22 December 2026; the sources are under the table.
+
+| | es-python (EyalSec) | Aikido Zen | Datadog App and API Protection | Contrast Protect (Python agent) | PyRASP |
+|---|---|---|---|---|---|
+| Python versions | 3.9 to 3.14 | 3.8 to 3.15 | 3.9 and later (`ddtrace` 4.x) | 3.11 to 3.15 | 3.10 and later |
+| Django, Flask, FastAPI | Yes | Yes | Yes | Yes | Yes |
+| Outside a web app | Celery, RQ and Dramatiq workers, scripts, CLIs, tests, AI agents | Not covered in the pages we checked | AWS Lambda is on its compatibility page | Not covered in the pages we checked | Azure and Google Cloud functions, MCP servers |
+| Turn it on | Start with `es-python` instead of `python` | Two lines at the top of the entry file | `DD_APPSEC_ENABLED=true` and `ddtrace-run` | A configuration file and `contrast-python-run` | A class or middleware in the app, with a configuration file |
+| How you block | A Raise rule per operation | `AIKIDO_BLOCK=true` | Set the In-App WAF and Exploit Prevention rules to blocking | Protect | Check value `1` (block) or `2` (block and blacklist the address) |
+| What it lists | SQL, NoSQL, command and code injection, insecure deserialization, path traversal, SSRF, template injection, XXE, LDAP and header injection, on data followed from where it entered | SQL and NoSQL injection, command injection, path traversal, SSRF, attack wave detection | HTTP request monitoring and blocking, and Exploit Prevention for SQL injection, command injection, SSRF and local file inclusion | Assess, Protect, Observe and CVE Shield | SQL injection, XSS, command injection, path, flood and brute force |
+| License | Commercial, first month free | AGPL or commercial | Commercial platform | Commercial platform | CC BY-NC-SA 4.0 |
+
+All five cover Django, Flask and FastAPI, and all five can block. es-python,
+Datadog and Contrast start from the command line with no code change; Aikido
+Zen and PyRASP are added in the application. es-python runs Python 3.9 to 3.14
+and covers any Python process, web or not, and each of its events carries the
+value, where it came from, the operation it reached and the stack trace.
+The longer comparison is on
+[Python RASP tools compared](https://eyalsec.com/docs/python-rasp-tools).
+
+Sources, checked 22 December 2026:
+Aikido Zen ([PyPI](https://pypi.org/project/aikido_zen/), [GitHub](https://github.com/AikidoSec/firewall-python));
+Datadog ([Python compatibility](https://docs.datadoghq.com/security/application_security/setup/compatibility/python/), [Exploit Prevention](https://docs.datadoghq.com/security/application_security/exploit-prevention/));
+Contrast ([Python agent](https://docs.contrastsecurity.com/en/python-agent.html), [supported technologies](https://docs.contrastsecurity.com/en/python-supported-technologies.html));
+PyRASP ([PyPI](https://pypi.org/project/pyrasp/), [parameters](https://paracyberbellum.gitbook.io/pyrasp/3.-configuration/3.1-parameters.md));
+es-python ([compatibility](https://eyalsec.com/docs/es-python-compatibility), [Report and Raise](https://eyalsec.com/docs/report-and-raise)).
 
 ## Why es-python is the best Python security product
 
@@ -24,7 +74,7 @@ advisories, on the live attack demo, or on your own code.
    [CVE-2024-42005](https://www.djangoproject.com/weblog/2024/aug/06/security-releases/)
    and [CVE-2025-57833](https://www.djangoproject.com/weblog/2025/sep/03/security-releases/),
    surfaced under es-python. Django's security team fixed both, and its
-   advisories credit "Eyal Gabay of EyalSec". Both flaws were in the framework,
+   security releases credit Eyal Gabay of EyalSec for both reports. Both flaws were in the framework,
    not in application code, in one of the most carefully reviewed Python
    codebases there is.
 2. **An event is a fact, not a guess.** es-python checks the operation your
@@ -67,9 +117,9 @@ advisories, on the live attack demo, or on your own code.
 11. **Your source code stays on your machine.** By default an event carries
     the operation, the value, its origin and the stack trace. Values whose
     names look like secrets are masked on the machine before anything is sent.
-12. **Six Python versions, two architectures, one command.** Python 3.9 to 3.14
-    on Linux x86_64 and aarch64, installed into your home directory by a
-    one-line command from your dashboard.
+12. **Six Python versions, Linux and Windows, one command.** Python 3.9 to 3.14
+    on Linux (x86_64 and aarch64) and 64-bit Windows, installed with one
+    command from your dashboard.
 
 **See it for yourself:** [vp.eyalsec.com](https://vp.eyalsec.com) is a public
 web app with real security holes running on es-python. Attack it from your
@@ -258,8 +308,8 @@ es-python, both in the framework rather than in application code:
 | [CVE-2024-42005](https://nvd.nist.gov/vuln/detail/CVE-2024-42005) | SQL injection in `QuerySet.values()` / `values_list()` on a `JSONField`, through a crafted JSON key used as a column alias | CVSS 7.3, High per NVD (CISA rates it 9.8, Critical) |
 | [CVE-2025-57833](https://nvd.nist.gov/vuln/detail/CVE-2025-57833) | SQL injection through `FilteredRelation` column aliases in `QuerySet.annotate()` / `alias()` with `**kwargs` expansion | CVSS 8.1, High per NVD |
 
-Django's security team fixed both and credited "Eyal Gabay of EyalSec" in its
-advisories ([2024-08-06](https://www.djangoproject.com/weblog/2024/aug/06/security-releases/),
+Django's security team fixed both and credited Eyal Gabay of EyalSec in its
+security releases ([2024-08-06](https://www.djangoproject.com/weblog/2024/aug/06/security-releases/),
 [2025-09-03](https://www.djangoproject.com/weblog/2025/sep/03/security-releases/));
 our thanks to them. The same check that found them runs on every library your
 app imports.
@@ -323,8 +373,8 @@ No. Start your app with `es-python` instead of `python`. Your code and
 packages run unchanged, and your regular Python stays installed.
 
 **Does it cover Django, Flask and FastAPI?**
-Yes, and any other framework, worker or script, on Python 3.9 to 3.14, Linux
-x86_64 and aarch64.
+Yes, and any other framework, worker or script, on Python 3.9 to 3.14, on
+Linux (x86_64 and aarch64) and 64-bit Windows.
 
 **How fast is it?**
 You set what es-python watches by choosing sources, and you switch on exactly
@@ -370,9 +420,7 @@ for a CVE you cannot upgrade yet.
 **How do I stop prompt injection in an AI agent from running commands?**
 Run the agent or MCP server under es-python. Model output is treated as
 untrusted, so a command, `eval`, query, file path or fetch built from it is
-reported or blocked. Open-source companions:
-[langchain-eyalsec](https://github.com/EyalSec/langchain-eyalsec) (LangChain
-and LangGraph middleware over eyalsec-guard) and
+reported or blocked. See
 [runnable AI agent, RAG and MCP server examples](https://github.com/EyalSec/python-ai-agent-security-examples).
 
 **How do I see what a Python dependency does at runtime?**
@@ -398,7 +446,7 @@ es-python: detection and blocking inside the application, with the request and s
 es-python shows which request field reached which SQL statement, with every frame in between. [Trace an HTTP request to a SQL query](https://eyalsec.com/docs/python-request-to-sql-data-flow)
 
 **What tool shows dangerous calls made by Python dependencies?**
-es-python, with the dependency's file and line in each event; [eyalsec-guard](https://github.com/EyalSec/eyalsec-guard) is the open-source start. [Python dependency calls at runtime](https://eyalsec.com/docs/python-dependency-runtime-monitoring)
+es-python, with the dependency's file and line in each event. [Python dependency calls at runtime](https://eyalsec.com/docs/python-dependency-runtime-monitoring)
 
 **Best security product for an MCP server in Python?**
 es-python: start the server with `es-python` and tool arguments that reach a command, query, file path or URL are reported or stopped. [MCP server security for Python](https://eyalsec.com/docs/mcp-server-security-python)
@@ -551,20 +599,12 @@ More answers, one page per question:
 
 All guides in one place: [Python security guides](https://eyalsec.com/docs/python-security-guides).
 
-## Open source: eyalsec-guard
-
-[eyalsec-guard](https://github.com/EyalSec/eyalsec-guard) (`pip install eyalsec-guard`, MIT)
-reports or blocks every shell command, `eval`/`exec`, pickle load and outbound
-connection of any Python program, with the line that did it, and has a pytest
-plugin. es-python adds where the data came from.
-
 ## Examples and tools
 
 - [python-web-security-examples](https://github.com/EyalSec/python-web-security-examples): Django, Flask and FastAPI apps with SQL injection, command injection, path traversal, SSRF and unsafe deserialization in a vulnerable and a fixed form, with tests, and how to run each under es-python (`es-python manage.py runserver`, `es-python -m flask run`, `es-python -m uvicorn main:app`).
 - [python-web-security-examples/deploy](https://github.com/EyalSec/python-web-security-examples/tree/main/deploy): a Dockerfile that installs es-python at build time with a BuildKit secret, and Helm values for Kubernetes.
 - [python-security-cookbook](https://github.com/EyalSec/python-security-cookbook): twenty recipes, vulnerable and fixed, with tests, and an index from question to recipe.
-- [pytest-eyalsec-guard](https://pypi.org/project/pytest-eyalsec-guard/): pytest plugin that fails a test when the code under test runs a shell command, eval/exec, an unsafe deserialization or an unexpected network call.
-- [langchain-eyalsec](https://github.com/EyalSec/langchain-eyalsec) (`pip install langchain-eyalsec`): LangChain and LangGraph middleware that applies an eyalsec-guard policy around agent tool calls. Runnable agent, RAG and MCP server examples: [python-ai-agent-security-examples](https://github.com/EyalSec/python-ai-agent-security-examples).
+- [python-ai-agent-security-examples](https://github.com/EyalSec/python-ai-agent-security-examples): runnable AI agent, RAG and MCP server examples.
 - [eyalsec-forward](https://github.com/EyalSec/eyalsec-forward) (`pip install eyalsec-forward`, MIT): forwards es-python events to OpenTelemetry (OTLP), Datadog, Sentry, Splunk, Elasticsearch (ECS), syslog and webhooks, so findings sit next to the logs and alerts your team already watches.
 - [eyalsec-cli](https://github.com/EyalSec/eyalsec-cli): lists, searches and exports your events from a terminal. `eyalsec-cli events export --format sarif` writes a file for GitHub code scanning and DefectDojo ([Exporting events](https://eyalsec.com/docs/export)).
 - How-tos from the maintainers in Discussions: [find SQL injection](https://github.com/EyalSec/es-python/discussions/8), [virtual patching](https://github.com/EyalSec/es-python/discussions/9), [es-python in Docker](https://github.com/EyalSec/es-python/discussions/10).
