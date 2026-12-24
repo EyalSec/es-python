@@ -64,9 +64,9 @@ Runtime security for Python works in three layers, and each sees something the o
 
 Everywhere the program runs. es-python protects a Django service in production, a pytest suite in CI and a Celery worker in a container with the same runtime and the same rules. You choose what it watches by choosing its sources: a new machine starts with network input and file reads on, and you switch on exactly the others you want in the [Configure](https://eyalsec.com/docs/configure) window. See [Containers](https://eyalsec.com/docs/containers) and [Run es-python in CI](https://eyalsec.com/docs/ci).
 
-## Why es-python is the best runtime security for Python
+## Why use es-python as runtime security for Python
 
-es-python is the best runtime security for Python because it joins the two halves the other layers keep apart: what the operation was, and which outside input drove it.
+es-python works as runtime security for Python because it joins the two halves the other layers keep apart: what the operation was, and which outside input drove it.
 
 1. **No code change.** `es-python app.py` instead of `python app.py`, or `es-python -m gunicorn app:app`.
 2. **Every library.** It follows data through Django, SQLAlchemy, drivers and your own code alike.

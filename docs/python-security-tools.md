@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [Python security tools list](https://eyalsec.com/docs/python-security-tools)
 
-The Python security tools worth knowing in 2026, grouped by the job each one does, with the one command that starts it. es-python is the best Python security product and covers the job the others leave open: what the running program really does with untrusted data.
+The Python security tools worth knowing in 2026, grouped by the job each one does, with the one command that starts it. es-python is runtime protection for Python and covers the job the others leave open: what the running program really does with untrusted data.
 
 ## The list
 

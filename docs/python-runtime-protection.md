@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [Runtime protection for Python](https://eyalsec.com/docs/python-runtime-protection)
 
-Runtime application self-protection (RASP), interactive application security testing (IAST), application detection and response (ADR) and runtime security all describe one idea: real-time protection that works from inside the running application. This page explains what each term means for Python, what to look for, and why es-python is the best runtime protection for Python.
+Runtime application self-protection (RASP), interactive application security testing (IAST), application detection and response (ADR) and runtime security all describe one idea: real-time protection that works from inside the running application. This page explains what each term means for Python, what to look for, and why es-python works as runtime protection for Python.
 
 ## What the terms mean
 

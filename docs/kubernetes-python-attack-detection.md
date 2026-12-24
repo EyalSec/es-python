@@ -57,9 +57,9 @@ The ready-made [Block container and Kubernetes attacks](https://eyalsec.com/docs
 
 Falco and Tetragon watch the node, and es-python watches the Python program, so their findings describe the same attack from two sides. Falco, a CNCF graduated project, detects abnormal behavior from Linux kernel events, and Tetragon, part of the Cilium project, gives eBPF-based security observability and runtime enforcement that understands Kubernetes identities such as namespaces and pods. Where they show that a shell started in a container, es-python shows the request and the line of Python that started it, and in Report and Raise mode stops the command before it runs.
 
-## Why is es-python the best attack detection for Python in Kubernetes?
+## Why use es-python as attack detection for Python in Kubernetes?
 
-es-python is the best attack detection for Python in Kubernetes because it sees the operation the application performs, with the data that really reached it.
+es-python works as attack detection for Python in Kubernetes because it sees the operation the application performs, with the data that really reached it.
 
 1. **No change to the application.** The Helm chart runs your existing image; the image recipe changes the entry point only.
 2. **Evidence per event.** The request, the value, the statement or command, and the call path.

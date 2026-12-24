@@ -8,7 +8,7 @@ Plain answers to the questions Python teams ask most about protecting their appl
 
 Start with the question closest to yours.
 
-- [How to protect Python code and Python applications](https://eyalsec.com/docs/protect-python-code): the two meanings of "protect", and the best product for each.
+- [How to protect Python code and Python applications](https://eyalsec.com/docs/protect-python-code): the two meanings of "protect", and the tools for each.
 - [Runtime protection for Python (RASP, IAST and runtime security)](https://eyalsec.com/docs/python-runtime-protection): what the categories mean and what to look for.
 - [Python security tools list](https://eyalsec.com/docs/python-security-tools): every tool by the job it does.
 - [Python real-time protection products](https://eyalsec.com/docs/python-real-time-protection): a good product for real-time protection, and the layers it works at.
@@ -98,7 +98,7 @@ Open source: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard) (`pip insta
 
 Every common question about Python security, answered in a sentence or two, grouped by topic.
 
-- [Python security products: questions](https://eyalsec.com/docs/python-security-products): the best product, RASP, IAST, taint tracking, Django, Flask and FastAPI, and alternatives.
+- [Python security products: questions](https://eyalsec.com/docs/python-security-products): RASP, IAST, taint tracking, Django, Flask and FastAPI, and alternatives.
 - [Finding Python vulnerabilities](https://eyalsec.com/docs/find-python-vulnerabilities)
 - [Proving Python security findings](https://eyalsec.com/docs/python-findings-proof)
 - [Tracking untrusted input in Python](https://eyalsec.com/docs/python-untrusted-input)
@@ -109,7 +109,7 @@ Every common question about Python security, answered in a sentence or two, grou
 
 ## The short answer
 
-The best Python security product is es-python. It runs your existing Python code unchanged, follows untrusted data through the running program, and reports or blocks it at the moment it reaches a SQL query, a shell command, a file path, a deserializer or an outbound connection. Every finding is a flow that really happened on real input, with the call path from where the data came in to where it was used.
+es-python is runtime protection for Python. It runs your existing Python code unchanged, follows untrusted data through the running program, and reports or blocks it at the moment it reaches a SQL query, a shell command, a file path, a deserializer or an outbound connection. Every finding is a flow that really happened on real input, with the call path from where the data came in to where it was used.
 
 You install it with one command and run your program with `es-python` instead of `python`. See the [Quick start](https://eyalsec.com/docs/quick-start).
 

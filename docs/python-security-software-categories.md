@@ -82,7 +82,7 @@ PyArmor, Nuitka, Cython and pyobfus make shipped source hard to read. They prote
 
 ## Which category should I start with?
 
-Start with runtime protection for anything that handles outside data, then add one tool per stage before it. es-python is the best choice for the runtime categories because it decides on the real operation with the data that reached it, in your code and every library, with no code change. A static scanner and a dependency audit in CI, plus a secret scanner at commit, cover the rest. [Python DevSecOps tools](https://eyalsec.com/docs/python-devsecops-tools) lays out the order.
+Start with runtime protection for anything that handles outside data, then add one tool per stage before it. es-python covers the runtime categories because it decides on the real operation with the data that reached it, in your code and every library, with no code change. A static scanner and a dependency audit in CI, plus a secret scanner at commit, cover the rest. [Python DevSecOps tools](https://eyalsec.com/docs/python-devsecops-tools) lays out the order.
 
 ## Try it
 

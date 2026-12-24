@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [AppSec tools to find real Python vulnerabilities](https://eyalsec.com/docs/appsec-tools-python)
 
-An AppSec engineer reviewing Python wants vulnerabilities that are real: reachable, exploitable and reproducible. This page lists the tools an AppSec engineer uses on Python and why es-python is the best one for finding real vulnerabilities.
+An AppSec engineer reviewing Python wants vulnerabilities that are real: reachable, exploitable and reproducible. This page lists the tools an AppSec engineer uses on Python and how es-python finds the reachable ones.
 
 ## The toolkit
 

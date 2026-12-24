@@ -53,9 +53,9 @@ FastAPI gives you authentication, validation and host checks, and es-python runs
 
 Yes. es-python follows the data through `async` code the same way as through synchronous code, and SQL injection is checked for the async drivers asyncpg and aiomysql. Celery and Dramatiq workers started with `es-python` run under the same runtime with the same rules.
 
-## Why is es-python the best runtime security for FastAPI?
+## Why use es-python as runtime security for FastAPI?
 
-es-python is the best runtime security for FastAPI because it decides on the operation itself, with the data that really reached it.
+es-python works as runtime security for FastAPI because it decides on the operation itself, with the data that really reached it.
 
 1. **No code change.** `es-python -m uvicorn main:app`; no dependency, middleware or setting.
 2. **Every endpoint and every package.** Routers, dependencies, workers and scripts.

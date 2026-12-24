@@ -59,7 +59,7 @@ Everything a Raise rule does not match is still reported, so detection continues
 
 Yes, as separate layers. A WAF filters traffic before it reaches Python, and kernel tools such as Falco watch process and file activity on the host. They see that something happened. es-python, inside the process, sees which input made it happen and stops it before it runs. See [Python ADR and runtime security tools](https://eyalsec.com/docs/python-adr-runtime-security-tools).
 
-## Why es-python is the best ADR and RASP for Python
+## Why use es-python as ADR and RASP for Python
 
 1. **One runtime, both jobs.** Detection with evidence, and blocking at the operation, with one rule set.
 2. **No code change.** Only the start command changes.

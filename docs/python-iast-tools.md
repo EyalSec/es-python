@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [Python IAST tools compared](https://eyalsec.com/docs/python-iast-tools)
 
-Interactive application security testing (IAST) for Python watches an application while tests, a scanner or a pentester exercise it, and reports the vulnerabilities those runs really reach. This page lists the Python IAST tools teams evaluate in 2026, what each one documents, and why es-python is the best IAST for Python.
+Interactive application security testing (IAST) for Python watches an application while tests, a scanner or a pentester exercise it, and reports the vulnerabilities those runs really reach. This page lists the Python IAST tools teams evaluate in 2026, what each one documents, and why es-python works as IAST for Python.
 
 ## The Python IAST tools
 
@@ -14,7 +14,7 @@ Interactive application security testing (IAST) for Python watches an applicatio
 | HCL AppScan on Cloud IAST | A Python IAST agent for pre-production | Flask and FastAPI |
 | Seeker (Black Duck) | An IAST product for web applications | See its language list |
 
-## Why es-python is the best IAST for Python
+## Why use es-python as IAST for Python
 
 1. **It runs anything Python runs.** A pytest suite, a Django or FastAPI server under a DAST scan, a Celery worker, a script: all the same command, with no agent to configure in the code.
 2. **It follows data through every library**, including compiled database drivers, so a flow that crosses SQLAlchemy, psycopg or a C extension arrives intact at the query.

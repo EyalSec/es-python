@@ -61,9 +61,9 @@ They cover the same flaw from two sides, and teams run them in one pipeline. Sem
 
 The [EyalSec Semgrep rules](https://github.com/EyalSec/semgrep-rules) flag request data reaching SQL, shell commands, deserializers, file paths and outbound URLs in Django, Flask and FastAPI, the same operations es-python watches at runtime.
 
-## Why is es-python the best way to confirm static findings in Python?
+## Why use es-python as a way to confirm static findings in Python?
 
-es-python is the best way to confirm static findings in Python because it answers the question a static finding leaves open: did attacker-controlled data reach this line, and what did it do there.
+es-python works as a way to confirm static findings in Python because it answers the question a static finding leaves open: did attacker-controlled data reach this line, and what did it do there.
 
 1. **Proof per finding:** the value, where it came from, and every frame to the sink.
 2. **An exploitability answer** on each event, so confirmed findings are fixed first.

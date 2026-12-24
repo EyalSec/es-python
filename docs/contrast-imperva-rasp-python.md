@@ -40,7 +40,7 @@ es-python. It is runtime protection made for Python alone: you start the program
 
 Full detail: [es-python compatibility](https://eyalsec.com/docs/es-python-compatibility).
 
-## Why es-python is the best RASP for Python teams
+## Why use es-python as RASP for Python teams
 
 1. **One runtime for IAST and RASP.** Report mode finds the flows in tests and production; Report and Raise mode stops them. You change a mode, not a product.
 2. **The real operation.** SQL injection is decided on the statement the driver sends, command injection on the command that runs, path traversal on the path that is opened. A parameterized query never fires.

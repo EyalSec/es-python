@@ -62,7 +62,7 @@ Keep running it under es-python, first in Report mode, then with Raise rules on.
 
 You choose per machine and per kind of operation, so you can watch real traffic first and turn on blocking rule by rule. [Event forwarding](https://eyalsec.com/docs/event-forwarding) sends events to your SIEM, chat or webhook. Falco on the nodes watches kernel activity as a second layer around the process. See [Report and Raise](https://eyalsec.com/docs/report-and-raise) and [Python security in production](https://eyalsec.com/docs/python-security-operations).
 
-## Why es-python is the best runtime tool in a Python pipeline
+## Why use es-python as a runtime tool in a Python pipeline
 
 1. **One product, two stages:** IAST in testing and RASP in production, with one rule set.
 2. **No code change:** `es-python -m pytest` in CI, `es-python -m gunicorn app:app` in production.

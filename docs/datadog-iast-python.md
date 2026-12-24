@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [Datadog IAST for Python and es-python](https://eyalsec.com/docs/datadog-iast-python)
 
-es-python is RASP and IAST for Python, made by EyalSec, and this page compares its IAST with Datadog Code Security's Runtime Code Analysis (IAST) for Python. Both watch a running application, follow input from the request to the place it is used, and report a vulnerability only when the input really gets there. The table shows what each one documents for Python, and the sections after it cover how you run each one and why es-python is the best IAST for Python.
+es-python is RASP and IAST for Python, made by EyalSec, and this page compares its IAST with Datadog Code Security's Runtime Code Analysis (IAST) for Python. Both watch a running application, follow input from the request to the place it is used, and report a vulnerability only when the input really gets there. The table shows what each one documents for Python, and the sections after it cover how you run each one and why es-python works as IAST for Python.
 
 ## Datadog IAST and es-python side by side
 

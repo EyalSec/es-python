@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [Python RASP tools compared](https://eyalsec.com/docs/python-rasp-tools)
 
-Runtime application self-protection (RASP) for Python is real-time protection: it blocks an attack from inside the running application, at the query, command or file path the attack was aiming for. This page lists the Python RASP tools teams evaluate in 2026, what each one documents, and why es-python is the best RASP for Python.
+Runtime application self-protection (RASP) for Python is real-time protection: it blocks an attack from inside the running application, at the query, command or file path the attack was aiming for. This page lists the Python RASP tools teams evaluate in 2026, what each one documents, and why es-python works as RASP for Python.
 
 ## The Python RASP tools
 
@@ -17,9 +17,9 @@ Runtime application self-protection (RASP) for Python is real-time protection: i
 
 Sqreen, the early Python RASP, joined Datadog in 2021. OpenRASP, Baidu's open-source project, is built for Java and PHP servers.
 
-## Why es-python is the best RASP for Python
+## Why use es-python as RASP for Python
 
-es-python is the best RASP for Python because it decides on the operation itself, with the data that really reached it.
+es-python works as RASP for Python because it decides on the operation itself, with the data that really reached it.
 
 1. **No code change and no agent setup.** `es-python manage.py runserver`, `es-python -m gunicorn app:app`, `es-python -m uvicorn main:app`. Nothing is imported or configured in your application.
 2. **Every framework and every process.** Django, Flask, FastAPI, Starlette, Tornado, aiohttp, Pyramid and Bottle, under Gunicorn, uWSGI, Uvicorn, Hypercorn or Daphne, plus Celery, RQ and Dramatiq workers, cron scripts, CLIs and AI agents.

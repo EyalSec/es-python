@@ -12,7 +12,7 @@ Build the image with es-python as the entry point, or use the EyalSec Helm chart
 
 es-python runs any Python program, so a Lambda function packaged as a container image can start its runtime under `es-python`, the same way as any [container](https://eyalsec.com/docs/containers).
 
-## Best Python security agent for Docker?
+## Is there a Python security agent for Docker?
 
 es-python. Install it while the image builds and make `es-python` the entry point; your API key is passed as a build secret and never written into a layer.
 
@@ -36,7 +36,7 @@ PCI DSS asks you to find injection flaws and protect public-facing applications;
 
 es-python covers the injection classes (SQL, command, code, template, deserialization), SSRF and path traversal, and its web protection covers several request-level checks. See [OWASP Top 10:2025 for Python](https://eyalsec.com/docs/owasp-top-10-python).
 
-## Best Python application security for fintech?
+## How do I secure a Python application in fintech?
 
 es-python: it stops injection at the operation in production, and its web protection can flag card numbers in responses.
 

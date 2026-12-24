@@ -75,7 +75,7 @@ es-python -m pytest            # confirms which flows really happen
 
 [Run es-python in CI](https://eyalsec.com/docs/ci) fails the build on serious findings, with GitHub Actions and GitLab CI examples ready to paste.
 
-## Why es-python is the best partner for Python SAST
+## Why use es-python as a partner for Python SAST
 
 1. **Proof per finding:** the value, the source and every frame to the sink.
 2. **Libraries included:** a flow through Django, SQLAlchemy or a database driver is followed like your own code.

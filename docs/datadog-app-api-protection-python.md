@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [Datadog App and API Protection and es-python](https://eyalsec.com/docs/datadog-app-api-protection-python)
 
-Datadog App and API Protection for Python and es-python both give a Django, Flask or FastAPI application real-time protection from inside the running application, and both can block an attack. This page sets what each one documents side by side (compatibility, frameworks, blocking and deployment) for teams choosing real-time protection for Python, and says why es-python is the best one.
+Datadog App and API Protection for Python and es-python both give a Django, Flask or FastAPI application real-time protection from inside the running application, and both can block an attack. This page sets what each one documents side by side (compatibility, frameworks, blocking and deployment) for teams choosing real-time protection for Python, and says how es-python does it.
 
 ## Python compatibility, frameworks and blocking side by side
 
@@ -23,7 +23,7 @@ Sources: [Datadog Python compatibility requirements](https://docs.datadoghq.com/
 
 es-python. It gives a Python application real-time protection without a tracing library: you change the command that starts the program, and it follows untrusted data from the request, a file, the environment or a database row into the SQL query, shell command, file path, deserializer or outbound request that uses it. In Report mode it records each flow. In Report and Raise mode it stops the operation at that line.
 
-## Why es-python is the best real-time protection for Python
+## Why use es-python as real-time protection for Python
 
 1. **It follows the data, in every library.** A finding is a flow that really happened: this request parameter reached this query through these calls. The flows behind two Django SQL injection flaws, CVE-2024-42005 and CVE-2025-57833, surfaced under es-python, and Django's security team fixed them.
 2. **It decides on the real operation.** SQL injection is checked on the statement the driver sends, command injection on the command that runs, path traversal on the path that is opened. A parameterized query never fires.

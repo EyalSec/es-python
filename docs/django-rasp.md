@@ -61,9 +61,9 @@ Run Django under es-python and open the Events page. An attempt that reaches a q
 
 Yes. es-python watches the operation wherever it happens, in your code, in Django or in a package you installed. The flows behind two Django SQL injection flaws, CVE-2024-42005 and CVE-2025-57833, surfaced under es-python, and Django's security team fixed them; our thanks to them for both fixes. [Protect Django between a CVE and your upgrade](https://eyalsec.com/docs/django-cve-mitigation) shows how to use that between a Django security release and your upgrade.
 
-## Why is es-python the best RASP for Django?
+## Why use es-python as RASP for Django?
 
-es-python is the best RASP for Django because it decides on the operation itself, with the data that really reached it.
+es-python works as RASP for Django because it decides on the operation itself, with the data that really reached it.
 
 1. **No code change.** `es-python manage.py runserver` or `es-python -m gunicorn project.wsgi`; no SDK, middleware or setting.
 2. **The whole project.** Views, the ORM, raw SQL, Celery tasks, management commands and every installed package.

@@ -26,7 +26,7 @@ Run it under es-python: dangerous operations reached by outside data are events,
 
 Free and open source: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard) (`pip install eyalsec-guard`) logs each command, `eval`, pickle load and connection the agent makes as one JSON line: `python -m eyalsec_guard --log agent.jsonl agent.py`.
 
-## Best security product for an MCP server in Python?
+## How do I secure an MCP server in Python?
 
 es-python. An MCP server that exposes file, shell or HTTP tools is covered with no code change: outside data reaching a file outside the intended folder, a command or an internal address is reported or blocked.
 

@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [Aikido Zen for Python and es-python](https://eyalsec.com/docs/aikido-zen-python)
 
-es-python is RASP and IAST for Python, made by EyalSec, and this page sets it beside Aikido Zen for Python, the in-app firewall library from Aikido Security. Both protect a Django, Flask or FastAPI application from inside the running process and both can block an attack. The table below shows what each one documents, so you can see how they differ in setup, coverage and reach, and why es-python is the best runtime protection for Python.
+es-python is RASP and IAST for Python, made by EyalSec, and this page sets it beside Aikido Zen for Python, the in-app firewall library from Aikido Security. Both protect a Django, Flask or FastAPI application from inside the running process and both can block an attack. The table below shows what each one documents, so you can see how they differ in setup, coverage and reach, and why es-python works as runtime protection for Python.
 
 ## Aikido Zen and es-python side by side
 

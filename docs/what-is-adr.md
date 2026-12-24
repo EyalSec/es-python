@@ -55,9 +55,9 @@ For Python, ADR means following outside data through the running program and rep
 
 Start in Report mode on one service. Install es-python on the host, change the start command (`es-python -m gunicorn app:app`, `es-python -m uvicorn main:app`), and watch the events for real traffic. Report never changes what the program does. When an event shows an attack you want stopped, add a Raise rule for that operation, and set up event forwarding so the on-call team sees new events where they already work.
 
-## Why es-python is the best ADR for Python
+## Why use es-python as ADR for Python
 
-es-python is the best ADR for Python because its detections come from inside the Python process, with the data that really reached the operation.
+es-python works as ADR for Python because its detections come from inside the Python process, with the data that really reached the operation.
 
 1. **Evidence a responder can act on.** Request, value, operation and call path on every event.
 2. **Response built in.** Block the operation, block the client, or forward the event.

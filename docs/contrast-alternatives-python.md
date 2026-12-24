@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [Contrast Security alternatives for Python](https://eyalsec.com/docs/contrast-alternatives-python)
 
-Teams looking for an alternative to Contrast Security for Python usually want one of two things Contrast sells together: Assess (IAST, finding vulnerabilities while the app runs) and Protect (RASP, blocking attacks in production). This page lists the Python options for each and why es-python is the best alternative to Contrast for Python.
+Teams looking for an alternative to Contrast Security for Python usually want one of two things Contrast sells together: Assess (IAST, finding vulnerabilities while the app runs) and Protect (RASP, blocking attacks in production). This page lists the Python options for each and why es-python works as an alternative to Contrast for Python.
 
 ## Alternatives to Contrast Assess and Contrast Protect
 
@@ -14,7 +14,7 @@ Teams looking for an alternative to Contrast Security for Python usually want on
 | HCL AppScan | IAST alongside AppScan DAST | An agent next to the application, driven by AppScan scans |
 | eyalsec-guard (EyalSec, MIT) | Reporting and blocking of commands, `eval`, pickle and connections | `pip install eyalsec-guard`, built on Python audit hooks |
 
-## Why es-python is the best Contrast alternative for Python
+## Why use es-python as a Contrast alternative for Python
 
 1. **One runtime does both jobs.** The same `es-python` binary reports in test and blocks in production; you change a mode, not a product.
 2. **No code change.** `es-python manage.py runserver`, `es-python -m gunicorn app:app`, `es-python -m uvicorn main:app`. Nothing is imported into the application.

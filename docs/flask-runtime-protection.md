@@ -55,9 +55,9 @@ Flask leaves the database layer to you, so the SQL your views build is exactly w
 
 Yes. es-python watches the operation wherever it happens, so Flask extensions, SQLAlchemy and any other installed package are covered like your own code. Celery and RQ workers started with `es-python` run under the same runtime with the same rules.
 
-## Why is es-python the best runtime protection for Flask?
+## Why use es-python as runtime protection for Flask?
 
-es-python is the best runtime protection for Flask because it decides on the operation itself, with the data that really reached it.
+es-python works as runtime protection for Flask because it decides on the operation itself, with the data that really reached it.
 
 1. **No code change.** `es-python -m flask run` or `es-python -m gunicorn app:app`; no extension, decorator or setting.
 2. **Every route and every package.** Blueprints, extensions, workers and scripts.

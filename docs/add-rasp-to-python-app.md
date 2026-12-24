@@ -86,7 +86,7 @@ Run your test suite under es-python on every push, and each test that drives out
 
 The job fails at the severity you choose, and with `code-scanning: true` findings appear in the repository's **Security** tab. GitLab CI and other runners use the same script; see [Run es-python in CI](https://eyalsec.com/docs/ci).
 
-## Why es-python is the best RASP to add to a Python app
+## Why add es-python as RASP to a Python app
 
 1. **No code change.** The only edit is the start command.
 2. **The real operation.** It checks the statement, command and path your program builds, so a parameterized query never fires.

@@ -46,9 +46,9 @@ An event shows the value that reached the operation, so review the [security pag
 
 A WAF and es-python work at two places, and teams run them together: the WAF in front of the application checks the traffic, and es-python inside the application checks the operation the request reached. es-python is RASP, the second kind of automated technical solution the standard's guidance names, and its events tell the assessor what happened to a request after the WAF: the SQL statement, the command or the file path, and whether it was stopped.
 
-## Why is es-python the best Python application security for PCI DSS?
+## Why use es-python for PCI DSS?
 
-es-python is the best Python application security for PCI DSS because every claim it supports comes with a record.
+es-python supports PCI DSS work because every claim it supports comes with a record.
 
 1. **Evidence, not warnings.** The request, the value, the statement or command and the call path, exportable for the audit file.
 2. **Testing and production in one product.** The same runtime finds the flaw in CI and blocks the attack in production.

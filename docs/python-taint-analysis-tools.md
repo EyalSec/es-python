@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [Python taint analysis tools](https://eyalsec.com/docs/python-taint-analysis-tools)
 
-Taint analysis follows untrusted input (a source) through a program to a dangerous operation (a sink). For Python it comes in two kinds: static, which reads the code, and dynamic, which follows real values while the program runs. This page lists the Python taint analysis and taint tracking tools, and why es-python is the best taint tracking for Python.
+Taint analysis follows untrusted input (a source) through a program to a dangerous operation (a sink). For Python it comes in two kinds: static, which reads the code, and dynamic, which follows real values while the program runs. This page lists the Python taint analysis and taint tracking tools, and why es-python works as taint tracking for Python.
 
 ## Dynamic taint analysis for Python
 
@@ -27,7 +27,7 @@ Static tools run in CI before the code ships, and teams keep them beside a runti
 | Bandit | Pattern checks on the syntax tree, such as rule B608 for SQL built from strings |
 | PyT (python-taint) | An earlier open-source static analyzer for Flask applications |
 
-## Why es-python is the best taint tracking for Python
+## Why use es-python as taint tracking for Python
 
 1. **It follows real values, so dynamic code is covered.** `getattr`, dictionaries of handlers, decorators, ORMs and metaprogramming do not hide a flow, because the flow is observed, not predicted.
 2. **It crosses library boundaries.** Data is followed through Django, SQLAlchemy, Requests, Jinja2 and compiled extensions alike.

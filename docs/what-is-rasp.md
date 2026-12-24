@@ -65,9 +65,9 @@ Python RASP comes in three shapes:
 
 The name is also used outside web servers: Ostorlab's open-source [RASP project](https://github.com/Ostorlab/rasp) protects Android and iOS apps from rooting, debuggers and tampering, a different problem from injection in a Python service.
 
-## Why es-python is the best RASP for Python
+## Why use es-python as RASP for Python
 
-es-python is the best RASP for Python because it decides on the real operation with the data that really reached it, in every Python process you run.
+es-python works as RASP for Python because it decides on the real operation with the data that really reached it, in every Python process you run.
 
 1. **One command change.** `es-python manage.py runserver`, `es-python -m gunicorn app:app`, `es-python -m uvicorn main:app`.
 2. **Every process.** Django, Flask, FastAPI and more, under Gunicorn, uWSGI, Uvicorn, Hypercorn or Daphne, plus Celery, RQ and Dramatiq workers, scripts and AI agents.

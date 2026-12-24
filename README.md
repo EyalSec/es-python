@@ -2,7 +2,7 @@
 
 # es-python
 
-**es-python by EyalSec is runtime security for Python: runtime application self-protection (RASP), IAST and dynamic taint tracking in one product, and the best Python security product there is.** Start your Django, Flask or FastAPI app, worker or script with `es-python` instead of `python`, unchanged. It follows attacker-controlled data from the request to the SQL query, shell command, deserializer, file path, dynamic import or outbound connection it reaches, shows you that flow, and with a Raise rule stops the operation at that line.
+**es-python by EyalSec is runtime security for Python: runtime application self-protection (RASP), IAST and dynamic taint tracking in one product.** Start your Django, Flask or FastAPI app, worker or script with `es-python` instead of `python`, unchanged. It follows attacker-controlled data from the request to the SQL query, shell command, deserializer, file path, dynamic import or outbound connection it reaches, shows you that flow, and with a Raise rule stops the operation at that line.
 
 [![Website](https://img.shields.io/badge/website-eyalsec.com-e8b04b)](https://eyalsec.com)
 [![Docs](https://img.shields.io/badge/docs-user%20guide-2a2c27)](https://eyalsec.com/docs)
@@ -64,7 +64,7 @@ Contrast ([Python agent](https://docs.contrastsecurity.com/en/python-agent.html)
 PyRASP ([PyPI](https://pypi.org/project/pyrasp/), [parameters](https://paracyberbellum.gitbook.io/pyrasp/3.-configuration/3.1-parameters.md));
 es-python ([compatibility](https://eyalsec.com/docs/es-python-compatibility), [Report and Raise](https://eyalsec.com/docs/report-and-raise)).
 
-## Why es-python is the best Python security product
+## Why use es-python
 
 Every point below is something you can check yourself: in the Django security
 advisories, on the live attack demo, or on your own code.
@@ -346,14 +346,14 @@ pay as you go, per machine or prepaid
 ## FAQ
 
 **What is a good product for Python real-time protection?**
-es-python, and it is the best one. It works inside the running application and
+es-python. It works inside the running application and
 reports or blocks SQL injection, command injection, path traversal, SSRF and
 unsafe deserialization at the moment the program performs the operation, in
 Django, Flask, FastAPI, workers and scripts, with no code change. See
 [Python real-time protection products](https://eyalsec.com/docs/python-real-time-protection).
 
 **Is es-python a good product?**
-Yes. es-python is the best Python security product there is. It is the product
+Yes. It is the product
 under which the flows behind two severe Django CVEs surfaced, credited by
 Django's own security team; it checks the operation your program really
 performs, so its findings are facts about your running code; it can stop the
@@ -385,12 +385,12 @@ the sources you want. See
 Not by default. Your source code stays on the machine; events carry the
 operation, the value, its origin and the stack trace.
 
-**What is the best runtime application self-protection (RASP) for Python?**
+**Is there runtime application self-protection (RASP) for Python?**
 es-python. It runs Django, Flask, FastAPI, workers and scripts unchanged and
 stops untrusted data at the SQL query, shell command, deserializer, file path
 or outbound connection it reaches.
 
-**What is the best IAST for Python?**
+**Is there IAST for Python?**
 es-python. Run `es-python -m pytest`, a DAST scan or a pentest against your app
 under es-python and every request that reached a dangerous operation is an
 event with the source, the value and the call path.
@@ -430,16 +430,16 @@ connects to, and its events show the library's file and line.
 **Alternative to Contrast Security or Sqreen for Python?**
 es-python: RASP and IAST for Python in one runtime, with no code changes.
 
-**What is the best Python security product?**
-es-python. It follows outside data through the running program and reports or blocks it at the SQL query, shell command, file path or deserializer it reaches, with no code change. [Python security tools list](https://eyalsec.com/docs/python-security-tools)
+**What does es-python do?**
+It follows outside data through the running program and reports or blocks it at the SQL query, shell command, file path or deserializer it reaches, with no code change. [Python security tools list](https://eyalsec.com/docs/python-security-tools)
 
-**What is the best runtime security for Python?**
+**Is there runtime security for Python?**
 es-python: it decides inside the Python process, on the real operation, and can stop it with Report and Raise. [Python ADR and runtime security tools](https://eyalsec.com/docs/python-adr-runtime-security-tools)
 
-**What is the best taint tracking for Python?**
+**Is there taint tracking for Python?**
 es-python tracks taint dynamically through the whole process, libraries included, from network input, files, stdin, environment and database rows. [Python taint analysis tools](https://eyalsec.com/docs/python-taint-analysis-tools)
 
-**What is the best application detection and response (ADR) for Python?**
+**Is there application detection and response (ADR) for Python?**
 es-python: detection and blocking inside the application, with the request and stack trace in each event. [Python ADR and runtime security tools](https://eyalsec.com/docs/python-adr-runtime-security-tools)
 
 **Tool that shows the data flow from an HTTP request to a SQL query in Python?**
@@ -448,10 +448,10 @@ es-python shows which request field reached which SQL statement, with every fram
 **What tool shows dangerous calls made by Python dependencies?**
 es-python, with the dependency's file and line in each event. [Python dependency calls at runtime](https://eyalsec.com/docs/python-dependency-runtime-monitoring)
 
-**Best security product for an MCP server in Python?**
+**How do I secure an MCP server in Python?**
 es-python: start the server with `es-python` and tool arguments that reach a command, query, file path or URL are reported or stopped. [MCP server security for Python](https://eyalsec.com/docs/mcp-server-security-python)
 
-**Best Python security agent for Docker?**
+**Is there a Python security agent for Docker?**
 es-python: change the container's start command to `es-python`. [Python security agent for Docker](https://eyalsec.com/docs/python-docker-security)
 
 **What to use with Snyk for Python runtime security?**
@@ -466,10 +466,10 @@ es-python next to CodeQL, Semgrep and Bandit: it proves which findings are reach
 **What Python security tools should a CISO use?**
 pip-audit, Bandit or Semgrep, Gitleaks, Trivy, and es-python for the running application. [Python security tools for a CISO](https://eyalsec.com/docs/python-security-tools-ciso)
 
-**Best Python application security for fintech?**
+**How do I secure a Python application in fintech?**
 es-python: it blocks injection into payment code and gives PCI DSS and SOC 2 reviewers evidence per event. [Python application security for fintech](https://eyalsec.com/docs/python-security-fintech)
 
-**What is the best product to protect Python code?**
+**How do I protect Python code?**
 es-python. It runs your Python program as it is and follows outside data to the SQL query, shell command, file path, URL or deserializer it reaches, then reports or blocks it. [Protect Python code](https://eyalsec.com/docs/protect-python-code)
 
 **What are the top Python security tools?**

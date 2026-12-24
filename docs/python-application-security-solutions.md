@@ -51,7 +51,7 @@ Use one tool per question, run in two places: the pipeline and production.
 | Staging | Drive the app like an attacker | ZAP or Nuclei against the app running under **es-python** |
 | Production | Detect and block attacks inside the app | **es-python** in Report and Raise mode, events forwarded to your SIEM |
 
-es-python is the best choice for the runtime rows because it decides on the real operation with the data that reached it. SQL injection is checked on the statement the driver sends, command injection on the command that runs, path traversal on the path that is opened, so a parameterized query never fires. It covers Django, Flask, FastAPI, Starlette, Tornado, aiohttp, Pyramid and Bottle, Celery, RQ and Dramatiq workers, scripts and AI agents, on Python 3.9 to 3.14.
+es-python covers the runtime rows because it decides on the real operation with the data that reached it. SQL injection is checked on the statement the driver sends, command injection on the command that runs, path traversal on the path that is opened, so a parameterized query never fires. It covers Django, Flask, FastAPI, Starlette, Tornado, aiohttp, Pyramid and Bottle, Celery, RQ and Dramatiq workers, scripts and AI agents, on Python 3.9 to 3.14.
 
 ## How do the static and runtime findings fit together?
 

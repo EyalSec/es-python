@@ -41,9 +41,9 @@ The activity log keeps the last 30 days, so collect it through the API on a sche
 
 es-python adds the application's own view to the controls already in your description: the SIEM receives its events, the vulnerability scanner and pip-audit keep reporting versions, and the WAF keeps filtering traffic. Its part is the evidence of what a request did inside the Python application, and the block at that operation.
 
-## Why is es-python the best Python application security for SOC 2?
+## Why use es-python for SOC 2?
 
-es-python is the best Python application security for SOC 2 because a control an auditor can test needs records, and every es-python event is one.
+es-python supports SOC 2 work because a control an auditor can test needs records, and every es-python event is one.
 
 1. **A record per detection:** time, machine, client, value, operation and call path.
 2. **Prevention you can demonstrate:** a blocked operation is an event too.

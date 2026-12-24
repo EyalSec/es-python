@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [Sqreen alternatives for Python](https://eyalsec.com/docs/sqreen-alternatives-python)
 
-Sqreen was the early RASP for Python web apps; it joined Datadog in 2021 and its agent was folded into Datadog App and API Protection. This page lists what Python teams use instead of Sqreen today and why es-python is the best Sqreen alternative for Python.
+Sqreen was the early RASP for Python web apps; it joined Datadog in 2021 and its agent was folded into Datadog App and API Protection. This page lists what Python teams use instead of Sqreen today and why es-python works as a Sqreen alternative for Python.
 
 ## What replaced Sqreen for Python
 
@@ -14,7 +14,7 @@ Sqreen was the early RASP for Python web apps; it joined Datadog in 2021 and its
 | Contrast Protect | The protection half of the Contrast Python agent | An agent added to the application |
 | eyalsec-guard (EyalSec, MIT) | An audit-hook guard for commands, `eval`, pickle and connections | `pip install eyalsec-guard` |
 
-## Why es-python is the best Sqreen alternative
+## Why use es-python as a Sqreen alternative
 
 Sqreen users liked one thing above all: protection that did not need a code change. es-python keeps that and goes further.
 

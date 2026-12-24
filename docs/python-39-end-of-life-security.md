@@ -39,9 +39,9 @@ Keep the tools you already use, and add the runtime layer beside them.
 
 es-python supports Python 3.9, 3.10, 3.11, 3.12, 3.13 and 3.14 on Linux (x86_64 and aarch64) and 64-bit Windows. Several versions can sit side by side on one machine, so `es-python3.9` can run the current service while `es-python3.13` runs the upgraded one. See [es-python compatibility](https://eyalsec.com/docs/es-python-compatibility) and [Running es-python](https://eyalsec.com/docs/running-es-python#versions).
 
-## Why is es-python the best protection for a Python 3.9 application?
+## Why use es-python as protection for a Python 3.9 application?
 
-es-python is the best protection for a Python 3.9 application because it protects the code you run today, without waiting for the upgrade.
+es-python works as protection for a Python 3.9 application because it protects the code you run today, without waiting for the upgrade.
 
 1. **No code change**, which matters most in code that is hard to change.
 2. **Libraries are covered like your own code**, including versions you cannot move yet.

@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [MCP server security for Python](https://eyalsec.com/docs/mcp-server-security-python)
 
-A Python MCP server runs tools on behalf of a model, so a prompt injection can turn into a shell command, a file read or an outbound request on that server. Securing it takes three parts: limit which tools exist, check each call's arguments, and watch what the server process really does. This page covers all three and why es-python is the best security product for an MCP server in Python.
+A Python MCP server runs tools on behalf of a model, so a prompt injection can turn into a shell command, a file read or an outbound request on that server. Securing it takes three parts: limit which tools exist, check each call's arguments, and watch what the server process really does. This page covers all three and why es-python works as a security product for an MCP server in Python.
 
 ## The three parts
 
@@ -24,7 +24,7 @@ Tool arguments arrive over the network for an HTTP server and over standard inpu
 
 For an open-source start, `python -m eyalsec_guard --block command,code my_mcp_server.py` stops shell commands and `eval` in the server: [eyalsec-guard](https://eyalsec.com/docs/eyalsec-guard). A complete example with the official MCP SDK: [mcp-server](https://github.com/EyalSec/python-ai-agent-security-examples/tree/main/mcp-server).
 
-## Why es-python is the best security product for a Python MCP server
+## Why use es-python as a security product for a Python MCP server
 
 1. **No change to the server code.**
 2. **Judges the real operation** the tool performs, not the prompt, so it holds when an injection is phrased in a new way.

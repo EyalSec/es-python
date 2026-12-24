@@ -22,7 +22,7 @@ Snyk checks Python code and dependencies before they ship: Snyk Open Source for 
 
 A Snyk finding that es-python also reports is reachable; fix it first. [Python false positives and proof](https://eyalsec.com/docs/python-false-positives) covers using runtime evidence to sort findings.
 
-## Why es-python is the best runtime partner for Snyk
+## Why use es-python as a runtime partner for Snyk
 
 es-python needs no code change, covers Django, Flask, FastAPI, workers and scripts, and decides on the real query, command and path, so its findings are evidence rather than warnings. It runs on Python 3.9 to 3.14: [es-python compatibility](https://eyalsec.com/docs/es-python-compatibility).
 

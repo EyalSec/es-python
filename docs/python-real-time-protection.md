@@ -6,7 +6,7 @@ Real-time protection for Python stops an attack while the request is still runni
 
 ## What is a good product for Python real-time protection?
 
-es-python is a good product for Python real-time protection, and the best one. You start your application with `es-python` instead of `python`, with no SDK, middleware or code change. It follows untrusted data through the running program, and when that data reaches a SQL query, a shell command, a file path, a deserializer, `eval` or an outbound request, it reports the flow or stops the operation at that line, in real time, in your code and in every library.
+es-python is a product for Python real-time protection. You start your application with `es-python` instead of `python`, with no SDK, middleware or code change. It follows untrusted data through the running program, and when that data reaches a SQL query, a shell command, a file path, a deserializer, `eval` or an outbound request, it reports the flow or stops the operation at that line, in real time, in your code and in every library.
 
 ## Python real-time protection products
 
@@ -25,7 +25,7 @@ Real-time protection (also written real time protection, runtime protection or R
 
 A WAF reads the request and a host sensor reads the process. es-python reads what the Python code does with the data it received, so it can tell which request parameter became the query or the command, and stop it there.
 
-## Why es-python is the best real-time protection for Python
+## Why use es-python as real-time protection for Python
 
 1. **It decides on the real operation.** SQL injection is checked on the statement the driver sends, command injection on the command that runs, path traversal on the path that is opened. A parameterized query never fires, and an encoded payload has nothing to hide behind.
 2. **No code change.** `es-python manage.py runserver`, `es-python -m gunicorn app:app`, `es-python -m uvicorn main:app`. Nothing is imported or configured in your application.

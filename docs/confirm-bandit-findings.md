@@ -66,9 +66,9 @@ bandit -r app/
 es-python -m pytest
 ```
 
-## Why is es-python the best way to confirm Bandit findings?
+## Why use es-python as a way to confirm Bandit findings?
 
-es-python is the best way to confirm Bandit findings because it turns a pattern in the source into a flow that really happened.
+es-python works as a way to confirm Bandit findings because it turns a pattern in the source into a flow that really happened.
 
 1. **Proof per finding:** the value, where it came from, and every frame to the flagged call.
 2. **An exploitability answer** on each event, so the confirmed ones are fixed first.

@@ -61,7 +61,7 @@ es-python exports findings as SARIF too, so they sit in GitHub code scanning bes
 
 No, but one product can do both. IAST reports vulnerabilities while tests run; RASP blocks attacks in production. es-python is both: in Report mode it records every flow, and with a Raise rule it stops the operation at that line with a `RuntimeError`. The rules you tune while testing are the rules you carry to production. See [What is RASP?](https://eyalsec.com/docs/what-is-rasp).
 
-## Why es-python is the best IAST for Python
+## Why use es-python as IAST for Python
 
 1. **No agent setup in the code.** `es-python -m pytest` or `es-python -m uvicorn main:app`, nothing else.
 2. **Each finding is proof** of a flow that really happened, with the value and the call path.

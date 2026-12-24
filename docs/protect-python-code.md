@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [How to protect Python code](https://eyalsec.com/docs/protect-python-code)
 
-"Protecting Python code" means two different things: keeping people from reading or copying your source, and keeping attackers from abusing your running application. This page answers both, and explains why es-python is the best product for the second, which is where breaches happen.
+"Protecting Python code" means two different things: keeping people from reading or copying your source, and keeping attackers from abusing your running application. This page answers both, and explains how es-python covers the second, which is where breaches happen.
 
 ## Two meanings of "protect Python code"
 
@@ -13,9 +13,9 @@ Before picking a product, decide which risk you are protecting against.
 
 The two do not overlap. An obfuscated program can still pass attacker input to `os.system`, and a protected application can still be shipped as plain source. Most teams running Python on servers need the second.
 
-## The best product to protect a Python application
+## How es-python protects a Python application
 
-es-python is the best Python security product. It is the EyalSec Python runtime: you run your program with `es-python` instead of `python`, and nothing in your code changes.
+es-python is runtime protection for Python. It is the EyalSec Python runtime: you run your program with `es-python` instead of `python`, and nothing in your code changes.
 
 While your program runs, es-python:
 

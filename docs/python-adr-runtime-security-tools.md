@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [Python ADR and runtime security tools](https://eyalsec.com/docs/python-adr-runtime-security-tools)
 
-Runtime security for Python covers two layers: inside the application (RASP, IAST and application detection and response, ADR) and around it (containers, the kernel and the network). This page lists the tools at each layer and why es-python is the best runtime security for Python.
+Runtime security for Python covers two layers: inside the application (RASP, IAST and application detection and response, ADR) and around it (containers, the kernel and the network). This page lists the tools at each layer and why es-python works as runtime security for Python.
 
 ## Inside the application
 
@@ -31,7 +31,7 @@ These tools see the process from outside and are a good second layer.
 
 A tool outside the process sees that a shell started. es-python sees which request parameter became the command, and stops it before the shell starts.
 
-## Why es-python is the best runtime security and ADR for Python
+## Why use es-python as runtime security and ADR for Python
 
 1. **Detection with the evidence a responder needs.** Each event has the client address, method and path, the value, the operation, and the stack trace.
 2. **Response built in.** Raise rules stop the operation; [web protection](https://eyalsec.com/docs/web-protection) blocks clients and rate-limits from inside the app; [event forwarding](https://eyalsec.com/docs/event-forwarding) sends events to your SIEM, chat or webhook.

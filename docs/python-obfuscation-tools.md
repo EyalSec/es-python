@@ -69,7 +69,7 @@ The two answer different questions, so they sit side by side.
 | Can someone with a browser or an API client make my code run their SQL, command or file path? | **es-python** |
 | Which of my static findings are reachable on real input? | **es-python** with your tests: `es-python -m pytest` |
 
-es-python is the best choice for the second and third questions because it decides on the operation itself, with the data that really reached it, in your code and every library, with no code change.
+es-python covers the second and third questions because it decides on the operation itself, with the data that really reached it, in your code and every library, with no code change.
 
 ## Try it
 

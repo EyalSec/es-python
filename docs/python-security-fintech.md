@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [Python application security for fintech](https://eyalsec.com/docs/python-security-fintech)
 
-Fintech teams running Django, Flask or FastAPI need two things from application security: no injection into the systems that move money, and evidence an auditor accepts. This page lists the tools a Python fintech stack uses and why es-python is the best Python application security for fintech.
+Fintech teams running Django, Flask or FastAPI need two things from application security: no injection into the systems that move money, and evidence an auditor accepts. This page lists the tools a Python fintech stack uses and why es-python fits fintech.
 
 ## The fintech Python security stack
 
@@ -15,7 +15,7 @@ Fintech teams running Django, Flask or FastAPI need two things from application 
 | Blocking those attacks in production | **es-python** Report and Raise |
 | Images and hosts | Trivy, Falco |
 
-## Why es-python is the best Python application security for fintech
+## Why use es-python for fintech
 
 1. **Evidence, not warnings.** Each event carries the request, the value, the SQL statement or command it reached, and the stack trace, which is what a PCI DSS or SOC 2 reviewer asks for.
 2. **Blocks at the operation.** A payment service in Report and Raise mode stops an injected query or command at that line, before it runs.

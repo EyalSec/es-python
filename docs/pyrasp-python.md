@@ -2,7 +2,7 @@
 
 Also on eyalsec.com: [PyRASP and es-python compared for Python](https://eyalsec.com/docs/pyrasp-python)
 
-es-python is RASP and IAST for Python, made by EyalSec, and this page compares it with PyRASP, an open-source runtime application self-protection package for Python web servers. Both aim to stop attacks from inside the application rather than at the network edge. They take different routes to that goal, and the table and sections below set out what each documents so you can see which approach fits the programs you run, and why es-python is the best runtime protection for Python.
+es-python is RASP and IAST for Python, made by EyalSec, and this page compares it with PyRASP, an open-source runtime application self-protection package for Python web servers. Both aim to stop attacks from inside the application rather than at the network edge. They take different routes to that goal, and the table and sections below set out what each documents so you can see which approach fits the programs you run, and why es-python works as runtime protection for Python.
 
 ## PyRASP and es-python side by side
 
